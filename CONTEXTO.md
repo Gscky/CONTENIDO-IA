@@ -66,3 +66,21 @@ Este archivo es para que otra cuenta de Claude siga exactamente donde quedamos. 
 - Prospección de marcas con Apolo (en pausa hasta tener esta pieza).
 - Docs del proyecto "Contenido IA" están en docs/ (el doc interno de errores no se incluye a propósito).
 - Skills propias en skills/ (subirlas en la cuenta nueva: Ajustes → Capacidades → Skills).
+
+## SIGUIENTE PASO (11-dic 23:25) — Toma 2d con la selfie aprobada
+- Gabo aprobó la **selfie desde abajo** (`6672021f-9c3d-4135-bbb4-7027a4e1e876`) como foto de inicio de la 2d. Va DESPUÉS de que parte el tren y ANTES de sacarse la mochila.
+- Por qué se deformaba su cara en las tomas de cuerpo entero: la cara ocupa pocos píxeles y el modelo la reinventa en cada cuadro. En primer plano (como la selfie) la cara se mantiene. Preferir planos cercanos para mostrarlo a él.
+- Video propuesto (falta OK de Gabo): **Happy Wan, solo foto de inicio, 3 s, 720p, audio, 6 créditos** (en el montaje se usan 2 s). Cotizar con estimate_video_cost antes.
+```
+9:16 vertical, 3 seconds, one continuous shot, no cuts. Photoreal, real-time speed.
+START FRAME: Image 1 (low selfie-angle close-up of him in the metro car).
+He holds the phone low at chest height and looks at the screen; the phone stays still in his hand, the camera angle never changes.
+0-0.8 s: he looks at the phone, calm.
+0.8-1.8 s: his eyes move up and he glances to the side, a little absent, looking ahead past the phone for a moment, head almost still.
+1.8-3.0 s: his eyes return to the phone screen.
+The train is moving: the whole picture sways very slightly and steadily; through the windows behind him the dark tunnel, with soft streaks of light sliding past from the RIGHT to the LEFT side of the picture about every 0.7 s, and their glow passes briefly over the ceiling and his face.
+SOUND: steady train rumble and wheel clatter in a tunnel. No music, no voices.
+NEGATIVE: no change to his face, hair, skin or expression beyond the eye movement, no face distortion, he never looks into the lens, no talking, no slow motion, no text, no logos, no cuts.
+```
+- Riesgos: que mire al lente (prompt lo prohíbe; si pasa, cortar ese tramo); que la cara se deforme al mover los ojos (movimiento mínimo, cabeza casi quieta); pelo castaño más claro que en 1a/1b (emparejar en color o con edición si hace falta).
+- Después: 2c (foto natural con celular `7407c6a4` u otra, con placas 9f239a1b/870b181e), rehacer la 2a con el flujo nuevo si la puerta antigua molesta, y seguir con la toma 3 (piezas del polerón).
