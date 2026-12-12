@@ -21,7 +21,7 @@ Este archivo es para que otra cuenta de Claude siga exactamente donde quedamos. 
 11. No comprar créditos. No borrar archivos sin confirmar uno por uno. Nunca mencionar ni enviar el doc interno de errores.
 
 ## Higgsfield (cuenta actual)
-- user CDN: `user_3MJAAH8htOjy7XpdkQkaG4ZDfOZ` · plan Plus · saldo ≈ **802,9 créditos** (11-dic 23:05).
+- user CDN: `user_3MJAAH8htOjy7XpdkQkaG4ZDfOZ` · plan Plus · saldo ≈ **798,9 créditos** (11-dic 23:20).
 - **Las URLs de resultados son públicas** y siguen vivas aunque se cambie de cuenta de Claude: `https://d8j0ntlcm91z4.cloudfront.net/user_3MJAAH8htOjy7XpdkQkaG4ZDfOZ/hf_<fecha>_<hora>_<jobid>.png|mp4`. Las subidas: `https://d2ol7oe51mr4n9.cloudfront.net/user_3MJAAH8htOjy7XpdkQkaG4ZDfOZ/<media_id>.<ext>`.
 - Si la otra cuenta de Claude conecta **la misma cuenta de Higgsfield**, todos los IDs de abajo siguen sirviendo tal cual.
 
@@ -52,7 +52,7 @@ Este archivo es para que otra cuenta de Claude siga exactamente donde quedamos. 
 
 ### Toma 2c — dónde quedamos
 - Placas vacías aprobadas: inicio (puerta casi cerrada) job `9f239a1b-7e9e-4e8a-90c1-afee3c4d657d`; fin (puerta cerrada, estación corrida) job `870b181e-5ff9-488a-b439-e82b2dc5956d`.
-- Gabo en la placa de inicio (Element + GPT Image 2.6): v1 `c31f097a-765f-49bd-a70e-5761c475b67f` (cuerpo entero, agarrado). Poses extra: 1 apoyado `de19006f-9fd2-439f-9d8c-571bc73000d8`, 2 mano en la cabeza mirando arriba `e96751b3-9595-4afa-8580-b1de9ddbeb31`, 3 cerca mirando el celular `c96288f7-0e9d-4cf5-ba9a-168ed8a1fd65`. **Gabo tiene que elegir cuál usar.**
+- Gabo en la placa de inicio (Element + GPT Image 2.6): v1 `c31f097a-765f-49bd-a70e-5761c475b67f` (cuerpo entero, agarrado). Poses extra: 1 apoyado `de19006f-9fd2-439f-9d8c-571bc73000d8`, 2 mano en la cabeza mirando arriba `e96751b3-9595-4afa-8580-b1de9ddbeb31`, 3 cerca mirando el celular `c96288f7-0e9d-4cf5-ba9a-168ed8a1fd65`. Gabo dijo que en esas salía "con cara de muerto" (prompt de cansancio exagerado + luz cenital brillante). Nuevas (11-dic 23:20, mucho mejor): **natural con celular** `7407c6a4-0139-4dea-b2f9-84f4a0214857` (cuerpo entero, mira el celu, cara normal) y **selfie desde abajo en el metro** `6672021f-9c3d-4135-bbb4-7027a4e1e876` (muy real; candidata para la 2d). Para la cara se pasaron sus selfies reales desde abajo como referencia: `1396a367-e3e6-42d9-bf30-9fa71bdaf9be`, `8f968e98-6df9-477a-98db-5116fdb1e5a4`, `1267ef09-14f7-4b67-bf2e-a84e78268a08`. Pedir cara normal con ojos abiertos y piel mate ("no shine, no sweat"). Ojo: en estas el pelo salió castaño más claro que en 1a/1b. **Gabo tiene que elegir cuál usar.**
 - Siguiente: hacer la foto de fin (solo cambia la rendija de la puerta, lejos de su cuerpo) y el video con Happy Wan inicio/fin (6 cr), o video solo desde la foto de inicio. Mostrar prompt y costo antes.
 - Prompt base para poner a Gabo en una placa (GPT Image 2.6, 2k, high, 9:16; medias: placa + cuadro `764aae62-16e1-4ca9-8781-8fb32cb1e67f` para la ropa + mochila + zapatillas):
   "Image 1 is the empty set: keep its camera, framing, door, bench with three seats, poles, walls, ceiling, floor and light exactly as they are. Add one person into Image 1: <<<2da3a45b-e4a9-469d-83f6-d5bd564746dc>>>, with exactly his face… [pose] … Outfit exactly as the man in Image 2 … the black backpack from Image 3 … the shoes and white socks from Image 4 … Real smartphone photo, real skin texture with pores, no beauty filter. No other people, no text, no logos."
