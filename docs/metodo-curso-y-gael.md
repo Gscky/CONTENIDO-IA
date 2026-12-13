@@ -44,3 +44,8 @@
 | Prompt de acciones sueltas | Formulario de 9 preguntas, con performance (intención, emoción) |
 | Maqueta 3D para todo | Blocking map (diagrama) como guía; 3D solo si la cámara es compleja |
 | Modelos baratos para todo | Probar el mismo prompt en 2-3 modelos (Seedance 2.5, Magi 2, Wan) en 480p y quedarse con el mejor |
+
+## Persona real vs persona ficticia (13-dic, conversación de Gabo con Gael y con Andrés, socio de Aberrante)
+- Para un personaje que es **una persona real**, ellos **no** usan el mismo flujo que para un personaje ficticio (entrenar Soul ID / hoja de personaje y generar desde ahí). Lo hacen de otra forma, más compleja; no dijeron cuál.
+- Por qué un personaje ficticio "siempre queda igual": no hay una cara original con la cual compararlo, así que cualquier variación pasa desapercibida. Con una persona real cualquier cambio se nota.
+- Hipótesis a probar (no confirmadas): (a) usar en cada toma fotos reales de la persona como referencia directa (sin Soul ni hoja intermedia), en primeros planos; (b) generar la toma con un "doble" y después reemplazar la cara con fotos reales (face swap / edición de cara); (c) grabar a la persona real y transformar el resto con Genjutsu. Preguntarle a Gael/Andrés cuál usan.

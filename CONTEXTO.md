@@ -84,3 +84,8 @@ NEGATIVE: no change to his face, hair, skin or expression beyond the eye movemen
 ```
 - Riesgos: que mire al lente (prompt lo prohíbe; si pasa, cortar ese tramo); que la cara se deforme al mover los ojos (movimiento mínimo, cabeza casi quieta); pelo castaño más claro que en 1a/1b (emparejar en color o con edición si hace falta).
 - Después: 2c (foto natural con celular `7407c6a4` u otra, con placas 9f239a1b/870b181e), rehacer la 2a con el flujo nuevo si la puerta antigua molesta, y seguir con la toma 3 (piezas del polerón).
+
+
+## LEER TAMBIÉN (12-13 dic)
+- **docs/metodo-curso-y-gael.md**: el método nuevo que reemplaza lo anterior (hoja de 4 planos en fondo gris, location sheet, ARRI Alexa 35, upscale + add detail antes de animar, formulario de 9 preguntas, blocking map, probar 2-3 modelos en 480p) y la nota sobre persona real vs ficticia.
+- En la otra cuenta Gabo no logró realismo: caras deformadas y la costura del polerón imprecisa. Próximo paso propuesto: documento de preproducción (idea, moodboard, guion de tomas, tratamiento, formulario de 9 preguntas por toma) con caras grandes y pocas tomas (10-15 s).
