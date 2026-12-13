@@ -49,3 +49,5 @@
 - Para un personaje que es **una persona real**, ellos **no** usan el mismo flujo que para un personaje ficticio (entrenar Soul ID / hoja de personaje y generar desde ahí). Lo hacen de otra forma, más compleja; no dijeron cuál.
 - Por qué un personaje ficticio "siempre queda igual": no hay una cara original con la cual compararlo, así que cualquier variación pasa desapercibida. Con una persona real cualquier cambio se nota.
 - Hipótesis a probar (no confirmadas): (a) usar en cada toma fotos reales de la persona como referencia directa (sin Soul ni hoja intermedia), en primeros planos; (b) generar la toma con un "doble" y después reemplazar la cara con fotos reales (face swap / edición de cara); (c) grabar a la persona real y transformar el resto con Genjutsu. Preguntarle a Gael/Andrés cuál usan.
+
+- **Dato de Gabo (13-dic):** Aberrante NO usa Genjutsu para nada; todo es IA pura. Gael a veces sí usa Genjutsu, pero ya genera solo con IA. **Decisión: seguir con IA pura y lo que ya tenemos (Element Gabo v2, selfies reales, placas del vagón)**, descartando la hipótesis (c) de grabarse.

@@ -1358,3 +1358,131 @@ Si te responde bien en qué toma vamos (la 2d, con la selfie), significa que ent
 **Gabo:**
 
 sube toodo
+
+---
+**Claude:**
+
+Listo, subí todo al repo **Gscky/CONTENIDO-IA**:
+- **archivo/** (649 MB): todo el material de trabajo. Están las hojas de personaje v1 a v12, tus fotos y selfies, las fotos del Soul ID, las placas, el storyboard, el animatic, la maqueta del vagón, las pruebas de modelos, las fotos del polerón y la ficha completa del proyecto.
+- **conversacion/conversacion.md:** el texto de esta conversación, tus mensajes y mis respuestas. Le quité los resultados técnicos y los links de subida.
+- **README.md:** actualizado para explicar las dos carpetas nuevas.
+
+Ya estaban de antes CONTEXTO.md, docs/, skills/, los clips aprobados y las fotos nuevas. No quedó nada pendiente por subir.
+
+**En el hilo nuevo**, agrégale al primer mensaje: "Lee también conversacion/conversacion.md". Así queda con todo el contexto.
+
+Insisto en volver el repo a **privado**, porque ahora tiene todas tus fotos.
+
+---
+**Gabo:**
+
+Ya, he estado trabajando en la otra cuenta y he logrado nada, no he logrado absolutamente nada, no he avanzado en nada. ¿Por qué? Porque no he logrado conseguir el realismo que quiero, las escenas que quiero. Tuve que cambiar la escena del polerón porque como hacía las cosas con Blender, las referencias que tomaba era como que los hilos se cosían súper mal. Como que nada es cinematográfico, como que quedó todo súper mal. Las piezas son imprecisas, traté de crearme con mi cara y todo el rato me deformaba la cara. Mi cara era cualquier otra cosa. Entonces, no sé si tiene que ver que cambiamos de cuenta, el Claude no está entrenado lo suficiente. Por ejemplo, no tiene las referencias, no tiene idea de quién es Aberrante, no tiene idea de quién es Gael. Pero por ejemplo, Gael sube contenido y no entiendo, le mandé un audio a él, pero no creo que me responda, pero no entiendo cómo hace para que quede tan real. Con ese realismo, con esa fluidez, la verdad, no me entra en la cabeza, como que no he podido entenderlo. Y porque no me sale así, porque yo no tengo el mismo contenido, porque no puedo lograr eso. Estoy un poco urgido, estresado.
+
+---
+**Claude:**
+
+Es frustrante pasar horas sin avanzar. El problema no es la cuenta ni que la otra no sepa cosas: es el **método**. Te explico por qué, con lo que ya habíamos visto de Gael y Aberrante.
+
+**Por qué a Gael y a Aberrante les queda tan real**
+- **Gael graba primero de verdad con el celular**, a él mismo moviéndose, y después la IA solo **cambia** cosas encima: la ropa, el lugar o un objeto. Es el método "IA vs REAL" que anotamos en las notas del proyecto, y en Higgsfield se llama **Genjutsu**. El movimiento, el peso del cuerpo y la cara salen de algo real, y por eso se ve fluido.
+- **Aberrante** usa tomas de 1 a 2 segundos, genera muchas versiones y se queda con el mejor segundo de cada una. Lo que ves es lo que sobrevivió.
+
+**Por qué a nosotros no nos sale**
+Le estamos pidiendo a la IA que **invente todo**: tu cara, cómo te mueves, cómo se cose la tela, desde bloques de Blender y texto. Es lo más difícil que se le puede pedir:
+- **La cara:** cuando sales de cuerpo entero ocupa pocos píxeles, y el modelo la reinventa en cada cuadro. Por eso se deforma.
+- **La costura:** los hilos cosiéndose son un detalle fino que ningún modelo hace bien. Sale impreciso y falso.
+
+**Lo que cambiaría desde hoy**
+1. **Grábate de verdad.** Celular vertical, que alguien te grabe en el Metro (o en un pasillo o una micro, si no te dejan) haciendo las acciones: entrar, agarrarte de la barra, mirar el celular, sacarte la mochila, sentarte. Con 2 o 3 repeticiones de cada una basta.
+2. **Usa esos clips reales tal cual** donde sirvan. Eres tú, así que tu cara es perfecta. Donde haga falta cambiar algo (la ropa, la luz, el lugar), lo pasamos por **Genjutsu**.
+3. **La IA solo para lo imposible:** el polerón, en tomas **sin tu cara**. Por ejemplo las piezas flotando y el polerón volando hacia la cámara, con cortes rápidos que no muestren la costura hilo por hilo, sino el antes y el después. Es más fácil, más barato y se ve mejor.
+4. **Achica la pieza:** 10 a 15 segundos bien hechos sirven más como portafolio que 28 a medias.
+
+Así combinas lo real con lo que la IA hace bien, que es exactamente lo que hacen ellos.
+
+¿Puedes grabarte hoy en el Metro, o en un lugar parecido, haciendo esas acciones?
+
+---
+**Gabo:**
+
+No necesariamente. Porque, por ejemplo, ¿cómo se llama? La persona que paga el curso, por ejemplo, te lo mencioné, él no graba sus cosas. Él no lo hace así. Aberrante, hay situaciones que no tienen cómo grabarlas y les quedan bien real igual. Haga él también. ¿Sabes? Con cosas de fijarse son cosas que no se pueden hacer, a menos que se haga con genjutsu y ese tipo de contenido, pero ahí los otros contenidos no se pueden hacer. Mira, te voy a enviar ejemplos para que te cambies tu mentalidad de que no se puede.
+
+---
+**Claude:**
+
+Tienes razón, me fui al extremo. Hay creadores que hacen escenas imposibles de grabar, sin nada real debajo, y les quedan reales: el del curso de AI Film School, Aberrante en varias de sus piezas. Se puede.
+
+Mándame los ejemplos. Con cada uno hago lo mismo que con Studio 95 y el reel de Blender:
+- lo separo **cuadro a cuadro** y mido cuánto dura cada toma;
+- reviso **qué tamaño tiene la cara en el cuadro**, cómo se mueve la cámara y qué luz usan;
+- busco las **señales de qué modelo es** (Seedance, Kling, Veo, Wan) y si parte de fotos de inicio;
+- te digo en concreto **qué hacen distinto a nosotros** y cómo lo replicamos en la toma que viene.
+
+Si alguno tiene un tutorial o explica su proceso, mándamelo también.
+
+---
+**Gabo:**
+
+Aquí te envío esta referencia, pero analízala. Sigamos su flujo, porque en nuestros prompts pasa eso, y según yo también estamos describiendo la escena en vez de darle la referencia. ¿Cachai? Pero esas cosas confunden a la IA y yo debo salir real, o sea, estos salen muy reales. Hagámoslo con cámara cinematográfica y todo. Mi otro Claude está haciendo pura weá, o sea, me dejó realmente la embarrada. Entonces hay que hacer un plan. Tú conoces todo, pagué el curso, acuérdate que pagué el curso $9. Te van a enviar las fotos de referencia de lo que he tomado apuntes, por ejemplo, de creación de imágenes. Y lo más complejo es la creación de imágenes y la preproducción. Es lo que más tenemos que poner énfasis, porque como en un estudio real, la preproducción, ¿qué define? Define las escenas, define el contexto, define qué pasa en cada segundo, dónde van a estar situados los personajes, qué referencias van a ocupar, qué cámaras vamos a ocupar, cuál va a ser el clima, cuál va a ser el audio, todo.
+
+---
+**Gabo:**
+
+[Image: original 2340x2024, displayed at 2072x1792. Multiply coordinates by 1.13 to map to original image.]
+
+---
+**Claude:**
+
+Analicé el reel de Gael y tus 13 páginas de apuntes. Tenías razón: el problema estaba en **cómo preparábamos**, no en el modelo. Lo dejé ordenado en el repo, en **docs/metodo-curso-y-gael.md**, para que la otra cuenta lo use igual.
+
+## Lo que dice Gael (y lo que hacíamos mal)
+1. **Hoja de personaje de 4 planos sobre fondo gris:** close-up, frontal, perfil y uno de cuerpo entero para la escala. El fondo blanco mata los detalles, y una hoja con muchas vistas chicas hace que el personaje se vea plástico. La nuestra no cumplía eso.
+2. **No describir el lugar con palabras, sino darle una foto del lugar como referencia.** Nosotros escribíamos párrafos describiendo el vagón.
+3. **Cámara de cine definida: ARRI Alexa 35.** Nosotros la habíamos prohibido para evitar el look falso. El error era escribir "cinematic", no definir la cámara.
+4. En todas sus tomas **la cara sale grande**, en primer plano o plano medio, con luz que sale de una lámpara o una ventana. Por eso a nosotros se nos deformaba la cara en los planos de cuerpo entero.
+
+## Lo que dice tu curso que nos faltaba
+- **Upscale con "add detail" de cada foto antes de animarla**, de 2K a 4K. Eso quita el aspecto plástico que deja la IA, y era justo lo que veías en tu cara.
+- **El formulario de 9 preguntas** para cada prompt: qué se genera; mapa de referencias con el rol de cada una; foto inicial; cámara y lente; acción con tiempos; actuación (intención, emoción); luz y materiales; audio; qué se mantiene igual.
+- **Blocking map:** un diagrama visto desde arriba con dónde está cada persona, cada cosa y la cámara, que después se traduce al prompt.
+- **Editar una cosa a la vez** con "Change / Preserve / Only change", y **sacar las referencias que confunden**.
+- **Probar el mismo prompt en 2 o 3 modelos en 480p** antes de decidir. Gael compara Seedance 2.5, Magi 2 y Wan 3.0.
+
+## Plan desde hoy (en orden, con tu OK en cada paso)
+1. **Preproducción en un solo documento:** idea, moodboard, guion de tomas, tratamiento y el formulario de 9 preguntas para cada toma. Con caras grandes y pocas tomas, 10 a 15 s.
+2. **Tu hoja de personaje nueva**, de 4 planos en fondo gris, hecha desde tus fotos reales. Después upscale con add detail. Es la base de todo y la aprobamos con zoom.
+3. **Hoja del lugar:** el vagón vacío que ya tenemos, más upscale.
+4. **Fotos de inicio de cada toma**, con tu hoja y la del lugar como referencias. Upscale antes de animar.
+5. **Video:** la misma toma en Seedance 2.5, Magi 2 y Wan, en 480p. El mejor se termina en 1080p.
+
+Esto también quedó anotado como base para una skill, como pusiste en tus apuntes.
+
+¿Parto por el paso 1, el documento de preproducción, con la idea del metro, o quieres replantear la idea para que calce mejor con caras grandes y pocas tomas?
+
+---
+**Gabo:**
+
+ok anotado y los usbes al repo Bueno, tuve la oportunidad de hablar con Gael y le pregunté a Andrés, que es un socio, el hermano de la novia de Aberrante. Me comentó que para hacer, por ejemplo, a un personaje como de persona real, no ocupan los, ¿cómo se llama? Como lo que estábamos haciendo, de poner, entrenar el personaje y todo, lo hacen de otra manera. No sé cómo, no sé cuál es la forma, pero no lo hacen igual, por ejemplo, que como si fuera a crear una persona ficticia y hacerlo. No sé cuál es la diferencia, pero es más complejo. Pero una persona ficticia siempre queda igual, si te has fijado. Pasa todo el otro repo, el contexto y todo, para poder seguir en ese cloud. Además, eso.
+
+---
+**Claude:**
+
+Ya quedó todo en el repo **Gscky/CONTENIDO-IA**:
+- **docs/metodo-curso-y-gael.md**: el método nuevo (lo de Gael y tus apuntes del curso), más una sección con lo que te dijeron sobre personas reales.
+- **CONTEXTO.md**: ahora tiene al final un "LEER TAMBIÉN" que manda a la otra cuenta a ese método. También dice que allá no salió el realismo y cuál es el siguiente paso: el documento de preproducción.
+
+Ya estaban de antes el archivo completo, la conversación, las skills, los clips y las fotos. En la otra cuenta, dile: **"Lee CONTEXTO.md, docs/metodo-curso-y-gael.md y conversacion/conversacion.md del repo antes de hacer nada."**
+
+**Sobre lo que te contaron de la persona real**, tiene mucho sentido. Un personaje ficticio "siempre queda igual" porque **no hay una cara original con qué compararlo**: si la nariz cambia un poco, nadie lo nota. Contigo cualquier cambio salta a la vista, porque tú y los que te conocen saben cómo eres.
+
+No sé exactamente qué hacen ellos. Las formas más probables, que dejé anotadas como hipótesis para probar, son:
+1. **Tus fotos reales como referencia directa en cada toma**, en primeros planos, sin pasar por Soul ni por una hoja intermedia. Es lo que funcionó con la selfie.
+2. **Hacer la toma con un "doble" y después reemplazar la cara** usando tus fotos reales.
+3. **Grabarte de verdad y transformar el resto** con Genjutsu.
+
+Lo más útil sería preguntarle a Gael o a Andrés cuál de las tres usan. Con esa respuesta ajustamos el flujo y dejamos de adivinar.
+
+---
+**Gabo:**
+
+Yo lo que sé es que aberrante, no, no ocupa genjutsu para nada, literal. Gael es un poco menos pro, así que ocupa genjutsu, pero ahora él puede crear videos con IA solamente con su cosa, pero tratemos de hacerlo con lo que teníamos. Y bueno, pasa todo al otro cloud, voy a ocupar el otro cloud. Pon todo en el repo y claro, eso. Para que pueda seguir la conversación contigo como eso.
