@@ -1,0 +1,6 @@
+# Cierre: Gabo de frente, capucha puesta, mirando a cámara (borrador, NADA generado)
+Modelo: Nano Banana Pro (acepta Elements). 2k, 9:16 en parámetros. 2 cr.
+Elements: Gabo v3 (cara, 20 fotos) + Element del polerón (a crear: catálogo + foto bolsillo con canguro + espalda D1).
+Referencia de escena: foto B aprobada (mismo vagón, misma luz).
+
+Ultra-real cinematic film still, rule of thirds. <<<GABO_V3>>> stands in the aisle of the same metro car as the reference photo at night, beside the curved steel pole, wearing <<<POLERON>>> with the hood up over his head. He faces the camera and looks straight into the lens with a calm, serious expression, eyes open, mouth closed. Medium shot from the chest up, camera at his eye height, 50 mm lens, his face on the upper third, the red seats and dark windows of the reference photo softly out of focus behind him. Key light from the white ceiling panels above, soft 2:1 ratio, gentle falloff with a soft shadow from the hood edge across his forehead. Palette from the reference photo: 60% cream car panels and steel, 30% charcoal grey, 10% red seats. Real skin texture with visible pores, matte skin, real cotton texture. Shot on ARRI Alexa Mini LF, crisp natural detail, minimal fine grain.
