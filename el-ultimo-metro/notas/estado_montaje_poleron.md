@@ -100,7 +100,8 @@
 - Hoja con polerón: de v15b a v22. **Oficial: imagenes_clave/Hoja_personaje_Gabo_v22_poleron.png** (Gabo: "está perfecto"). Detalle y versiones en produccion/hoja_poleron/LEEME.md.
   - Espalda = la de la v15b tal cual (no se re-edita con IA). Una sola cara por hoja. Letras falsas del costado se quedan.
 - Nuevo: reel estilo moda con cámara que gira alrededor de Gabo, en el vagón, en su lugar de siempre. Hecho con maqueta 3D Jutsu (escena REEL_camara) + Happy Wan video_edit.
-  - Borrador 480p (job 77404dae, 7 cr): cámara y vagón bien, bordado bien, cara parecida pero no idéntica. Final 720p cotizado en 14 cr, esperando OK.
+  - Borrador 480p (job 77404dae, 7 cr): cámara y vagón bien, bordado bien, cara parecida pero no idéntica. Gabo lo aprobó; upscale a 1080p (job a60186d9, 1,38 cr) = produccion/reel_camara/reel_camara_v1_1080p.mp4.
   - Todo en produccion/reel_camara/LEEME.md.
-- Saldo después del borrador: 389 cr.
+- Saldo después del upscale: ~387,6 cr.
+- Siguiente: reel de DETALLES del polerón con el mismo método (maqueta Jutsu escena REEL_detalles, muy explícita).
 - Pendiente: foto de cierre (primer plano, capucha a las cejas, serio a cámara) usando la v22; prompt_cierre_v7_primer_plano.md.

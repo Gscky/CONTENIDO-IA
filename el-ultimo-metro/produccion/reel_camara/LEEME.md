@@ -13,7 +13,7 @@ Reglas de Gabo: la cámara exacta a la referencia, el vagón exacto, y él siemp
 ## Generación
 - Happy Wan, `video_edit`, 480p, 7 s. Medias: video_references = maqueta `be0fd8bf`; image_references = hoja v22 `1bf873bc` + vagón vacío `c773a91d` (Placa_2c_cerrada_v1).
 - Resultado: cámara y vagón como la maqueta, bordado de la espalda bien. Cara parecida pero no idéntica (nariz y labios), a 480p.
-- Final 720p cotizado: 14 cr (pendiente del OK de Gabo).
+- Gabo aprobó el borrador ("no está malo"). Upscale a 1080p (ByteDance, preset aigc, 24 fps, job `a60186d9-e628-4497-8ef7-8ff004cb8254`, 1,38 cr): `reel_camara_v1_1080p.mp4`. Mismo video, más nítido (el upscaler no tiene 720p; parte en 1080p).
 
 ## Maqueta 3D Jutsu
 - Proyecto `e8a66025-cbb1-4cfd-9450-54ddc2e61164`, escena **REEL_camara** (revisión 52). Usa ENV_vagon, ENV_asientos, ENV_barras.
