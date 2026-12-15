@@ -39,7 +39,7 @@ El MK2 real: barra de luz trasera roja continua; "GR-FOUR" (izq.) y "GR YARIS" (
 | 1A | Foco delantero derecho + borde del capó. Cámara a 1 m, a la altura del foco, dolly lateral 10–15 cm; franja de sol cruza el borde del capó | ✅ imagen `4ccc298c` (desde recorte `5e6a7cf9`), video `bfec428d` (bien: foco intacto, franja de sol) |
 | 1B | Rueda delantera derecha, diagonal 45°, a 0,9 m, cámara 0,38 m de alto, trompa casi afuera | Imagen = recorte real 16:9 `54f4dc27` (rueda_real_16x9_IMG_1299.jpg). **Video pendiente** (push-in lento, 3 s) |
 | 1C | 3/4 trasero en pits: se enciende la barra de luz y el motor | ✅ video `a66a965b` (Gabo: "está bien, se enciende, suena, se ve el humo"; sonido no es el real → se edita) |
-| 2 | Escape en pits recién encendido: humo + acelerada | Imagen ✅ `dfe305d0`. Video v1 `58c9e864` (bien, humo; **falta que el auto se mueva al acelerar**). **v2 pendiente** con prompt nuevo (`prompts/toma2_escape.md`) |
+| 2 | Escape en pits recién encendido: humo + acelerada con la carrocería meciéndose | ✅ Imagen `dfe305d0`. ✅ **Video v2 APROBADO `1b8697c9-508c-4934-9442-426784970ff4`** (15-dic 17:02; prompt "con movimiento" de `prompts/toma2_escape.md`). v1 `58c9e864` tenía humo pero el auto no se movía |
 | 3 | Pista: rueda trasera en curva derecha | Pendiente. Decidir: rueda izq. sobre piano azul/blanco vs rueda der. sin tocar. Placa curva: Element `9c0d6e4c` (upscale `2fb67d63`) |
 | 4 | Pista: el auto pasa sobre una cámara a ras de suelo | Pendiente. **Falta foto real a ras de suelo** (celular en el piso mirando bajo el parachoques) |
 Después: upscales, montaje, color parejo, **sonido real del motor desde los videos de Gabo**.
@@ -76,7 +76,7 @@ URLs públicas: resultados `https://d8j0ntlcm91z4.cloudfront.net/user_3MJAAH8htO
 - 1A imagen `4ccc298c` · recorte `5e6a7cf9-1923-4046-acb6-cf8f01b19775` · video `bfec428d-0530-45eb-90f3-5150afd3e982`.
 - 1B recorte real `54f4dc27-a303-457b-97a5-a79aab15641c` · block map geométrico `63aeebd8-f238-43d6-8793-babb4a1df005` (diagonal generada `f7581eaa` quedó "caricaturesca": descartada).
 - 1C video `a66a965b-19f1-4989-956e-185cfd6ed6c1`. (Video `05fa058a` con corte a un foco inventado: descartado.)
-- 2 escape: block map 90 cm `1a6b3141-3a1b-45d6-92eb-aa85b1951bec` (Element `9cf177e5-dd22-48e0-9012-ef93ed1da7c0`), amplio `c912c30d-5d68-4168-8693-57d98d0eceef`, zoom `94601229-6980-47d7-aed7-b8054073bfa1` · imagen `dfe305d0-0370-4a10-9a68-1c5ee4a511ec` (copia en `imagenes_clave/`) · video v1 `58c9e864-b7c6-40d6-9450-e23b82e99012`.
+- 2 escape: block map 90 cm `1a6b3141-3a1b-45d6-92eb-aa85b1951bec` (Element `9cf177e5-dd22-48e0-9012-ef93ed1da7c0`), amplio `c912c30d-5d68-4168-8693-57d98d0eceef`, zoom `94601229-6980-47d7-aed7-b8054073bfa1` · imagen `dfe305d0-0370-4a10-9a68-1c5ee4a511ec` (copia en `imagenes_clave/`) · video v1 `58c9e864-b7c6-40d6-9450-e23b82e99012` · **video v2 APROBADO `1b8697c9-508c-4934-9442-426784970ff4`**: https://d8j0ntlcm91z4.cloudfront.net/user_3MJAAH8htOjy7XpdkQkaG4ZDfOZ/hf_20261215_200207_1b8697c9-508c-4934-9442-426784970ff4.mp4
 
 **Otros**
 - Doc de preproducción (Claude Docs): artifact `fed405c9-873f-47e4-be99-2a567ea121a0` (rev 66).
@@ -95,6 +95,6 @@ URLs públicas: resultados `https://d8j0ntlcm91z4.cloudfront.net/user_3MJAAH8htO
 - Blender local en su MacBook Air (Apple Silicon). Para conectar Claude con Blender: instalar el MCP "Higgsfield use Blender" (`fnf-blender-mcp@latest`) desde **Claude Desktop → Code → Local** (no desde el chat). Alternativa: Claude escribe scripts bpy y Gabo los corre en la pestaña Scripting.
 
 ## Siguiente paso inmediato
-1. Gabo genera el **video v2 del escape** con `prompts/toma2_escape.md` (versión "con movimiento").
-2. Video de la **1B** (rueda real, push-in lento).
-3. Decidir toma 3 y conseguir foto a ras de suelo para la 4.
+1. Video de la **1B** (rueda real, push-in lento).
+2. Decidir toma 3 y conseguir foto a ras de suelo para la 4 (usar el mismo método que la toma 2: block map por código → Nano Banana 3 con escena + foto real + mapa → Happy Wan).
+3. Montaje de la escena A (1A → 1B → 1C → 2) con el sonido real del motor.

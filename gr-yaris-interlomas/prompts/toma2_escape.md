@@ -32,7 +32,7 @@ HOLD FOR THE FULL TIMELINE
 Same car, matte grey wrap, bronze wheel, red caliper, gloss-black diffuser with honeycomb mesh, red reflector and stainless exhaust tip as in the first frame; same garage, same sunlight. No motion blur, no transitions, no text.
 ```
 
-## Video v2 — CON MOVIMIENTO (pendiente de generar)
+## Video v2 — CON MOVIMIENTO (APROBADO por Gabo → job 1b8697c9-508c-4934-9442-426784970ff4, 15-dic 17:02)
 Mismos parámetros. Agrega la reacción de la carrocería a la acelerada (pedido de Gabo: "que se note que tiene mucha potencia").
 
 ```
