@@ -185,7 +185,7 @@ Para un objeto real y específico (el auto del cliente, un producto) la regla de
 - Fotos de prensa de otra unidad (otro color, otras llantas, colas cromadas) como referencia del objeto: contaminan. Solo sirven para lugar o accesorios.
 - Pasar texturas por Seedream o pasar el color de una foto a otra con código: no arregla el look de render; hay que volver a píxeles reales.
 
-### Movimiento físico de un auto detenido
+### Movimiento físico de un auto detenido (validado: video aprobado `1b8697c9`, prompt completo en `gr-yaris-interlomas/prompts/toma2_escape.md`)
 - Motor encendido: humo en pulsos con el ralentí, ondas de calor detrás de la cola, vibración fina.
 - Acelerada en neutro: "the whole car body rocks on its suspension with the engine torque: the rear corner dips about 2 cm and rises back, the exhaust tip shakes; the tyres stay planted and the car does not move forward". Separar la cámara del auto: "the camera rig is separate from the car and stays steady; only the car reacts".
 - Luces: si no deben encenderse, decirlo en positivo ("all lights stay off: the reflector keeps its unlit color").
