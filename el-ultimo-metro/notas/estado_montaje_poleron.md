@@ -95,3 +95,12 @@
 ## 14/12 17:45 (hora Chile) · Cierre v7 preparado, sin gastar
 - Feedback v6: más cerca (manos apenas en el borde), capucha casi hasta las cejas, ojos cansados no, cara aún no del todo.
 - Nuevo dibujo staging_cierre_v2.png (primer plano, barra detrás del hombro) y prompt_cierre_v7_primer_plano.md. Pendiente aprobación de GABO (0,75 cr NB3).
+
+## 14/12 21:00–22:45 (hora Chile) · Hoja v22 aprobada + reel de cámara
+- Hoja con polerón: de v15b a v22. **Oficial: imagenes_clave/Hoja_personaje_Gabo_v22_poleron.png** (Gabo: "está perfecto"). Detalle y versiones en produccion/hoja_poleron/LEEME.md.
+  - Espalda = la de la v15b tal cual (no se re-edita con IA). Una sola cara por hoja. Letras falsas del costado se quedan.
+- Nuevo: reel estilo moda con cámara que gira alrededor de Gabo, en el vagón, en su lugar de siempre. Hecho con maqueta 3D Jutsu (escena REEL_camara) + Happy Wan video_edit.
+  - Borrador 480p (job 77404dae, 7 cr): cámara y vagón bien, bordado bien, cara parecida pero no idéntica. Final 720p cotizado en 14 cr, esperando OK.
+  - Todo en produccion/reel_camara/LEEME.md.
+- Saldo después del borrador: 389 cr.
+- Pendiente: foto de cierre (primer plano, capucha a las cejas, serio a cámara) usando la v22; prompt_cierre_v7_primer_plano.md.

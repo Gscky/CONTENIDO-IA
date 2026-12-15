@@ -1,0 +1,9 @@
+9:16 vertical, 7 seconds. Edit Video 1 into a real video. Photoreal, real-time speed.
+REFERENCES — Video 1: a simple 3D mock-up of this exact shot. Keep exactly its camera path, camera timing, lenses and shot sizes, his position and the position of every object (poles, seats, doors, windows, ceiling). Do NOT keep its simple shapes, its flat colours or its toy-like figure. Image 1: the person and the outfit, exactly as in Image 1 (his face, body, legs, shorts, sneakers, watch and the hoodie with the hood up). Image 2: the place, exactly this metro car (walls, red seats with dark grey cushions, vertical steel poles, overhead rails, doors, windows and ceiling light strips).
+THE SET — The empty metro car of Image 2, no other passengers. The train is running through a dark tunnel: every window is black. Doors closed.
+HIM — He stands still on the same spot the whole time, right next to the vertical steel pole, both hands inside the front pocket of the hoodie. His body does not walk or turn; only his head and eyes move: he keeps looking straight into the camera lens and turns his head to follow it as it moves around him. When the camera is behind him he looks back at it over his shoulder. Serious face.
+CAMERA — exactly the path of Video 1: high angle looking down at him → eye-level arc from his left side to his back → close three-quarter shot of his face → low medium shot arcing to the front → pulls back and down to full body from below → rises above him and ends on the same frame as the first one (loop).
+LIGHT — only the car's own white ceiling light strips, soft, from above.
+PRODUCT — exactly the hoodie from Image 1, front, pocket and back embroidery.
+SOUND — metro car running through a tunnel, no music, no voices.
+NEGATIVE — no slow motion; no other people; no change to his face, body or outfit; no text or logos except the hoodie's own embroidery; no 3D-render look, no plastic skin.

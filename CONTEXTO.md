@@ -29,6 +29,7 @@ Este archivo es para que otra cuenta de Claude siga exactamente donde quedamos. 
 - **Element "Gabo v2"**: `2da3a45b-e4a9-469d-83f6-d5bd564746dc` (20 fotos reales neutras). Se usa en el prompt como `<<<2da3a45b-e4a9-469d-83f6-d5bd564746dc>>>` con GPT Image 2.6. **Funcionó muy bien.**
 - Soul ID "Gabo v2": `e2b13a56-ca0e-4da4-b7a0-f9eef231a014` (Soul 2.0). Sirve para fotos desde cero; **NO sirve para meterlo dentro de una placa** (la ignora).
 - Hoja de personaje v12 (frente GPT + perfil v6): media `a1326156-343c-4464-bce0-f59fe11667e3` (archivo en imagenes_clave/).
+- **Hoja con polerón v22 (aprobada 14-dic):** `el-ultimo-metro/imagenes_clave/Hoja_personaje_Gabo_v22_poleron.png`, media `1bf873bc-a261-4b83-b6e5-3800a566d048`. Ver el-ultimo-metro/produccion/hoja_poleron/LEEME.md.
 - Ropa: polera negra suelta cuello redondo, reloj digital negro en muñeca derecha, mochila negra en los dos hombros, jorts de mezclilla celeste bajo la rodilla, calcetines blancos, zapatillas negras chunky.
 - Elementos de continuidad: mochila `e4f57871-0e11-4955-b8d0-88e265bbf6c6`, zapatillas+calcetines `4881fa81-b721-4ef4-8e2f-80ca83ca7a7d`. Foto de referencia vagón real: `e25c3dd1-e834-4cc7-b61a-bbd5f746ec46`.
 
@@ -89,3 +90,7 @@ NEGATIVE: no change to his face, hair, skin or expression beyond the eye movemen
 ## LEER TAMBIÉN (12-13 dic)
 - **docs/metodo-curso-y-gael.md**: el método nuevo que reemplaza lo anterior (hoja de 4 planos en fondo gris, location sheet, ARRI Alexa 35, upscale + add detail antes de animar, formulario de 9 preguntas, blocking map, probar 2-3 modelos en 480p) y la nota sobre persona real vs ficticia.
 - En la otra cuenta Gabo no logró realismo: caras deformadas y la costura del polerón imprecisa. Próximo paso propuesto: documento de preproducción (idea, moodboard, guion de tomas, tratamiento, formulario de 9 preguntas por toma) con caras grandes y pocas tomas (10-15 s).
+
+## LEER TAMBIÉN (14 dic noche)
+- **el-ultimo-metro/notas/estado_montaje_poleron.md** (última sección): hoja v22 aprobada y reel de cámara que gira.
+- **el-ultimo-metro/produccion/reel_camara/LEEME.md**: maqueta 3D Jutsu (escena REEL_camara), prompt y borrador Happy Wan.
