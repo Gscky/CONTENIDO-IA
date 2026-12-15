@@ -1,0 +1,100 @@
+# CONTEXTO — GR Yaris en Interlomas · estado al 15-dic-2026, 17:00 (Chile)
+
+Este archivo es para que otra cuenta de Claude siga exactamente donde quedamos. **Léelo entero antes de hacer nada.** Después lee `skills/director-video-realista/SKILL.md` (sección "Autos y productos reales"), `skills/joshhoole-image-director/SKILL.md` y `skills/tig-blocking-map/SKILL.md`.
+
+## Quién y qué
+- Gabo (Chile) arma con Luca un estudio de contenido con IA. Herramienta: **Higgsfield** (MCP). Hablar en español de Chile, simple y directo. "Fixfield" = Higgsfield.
+- Pieza: video cinematográfico de ~12 s, **16:9**, del **auto propio de Gabo**. Meta: calidad de marca ("cuando nos contrate una marca de autos"). **Tiene que estar hecho CON IA**, no con su video real.
+- Auto: **Toyota GR Yaris MK2 2024 (facelift) GR-FOUR**.
+  - Wrap **gris mate** (brillo satinado suave). Techo de **carbono forjado**. Espejos de carbono.
+  - Llantas **forjadas bronce de 10 rayos** (pares), calipers **rojos con logo GR**, neumáticos **Yokohama Advan Neova**.
+  - Colas de escape: **acero inoxidable con hollín** (se ven oscuras por uso; NO son negras). Una cola redonda por lado.
+  - Patente real VG·GZ·58 → en la pieza se reemplaza por una **placa blanca "GR"** (estilo Toyota Gazoo Racing, ver foto de prensa IMG_1384).
+  - Medidas reales: largo 3,99 · ancho 1,81 · alto 1,46 m · entre ejes 2,56 m · ruedas Ø 0,64 m · trocha ±0,765 m · voladizo trasero 0,65 m · delantero 0,785 m. Colas: Ø ~11 cm, a 27 cm del suelo, ~62 cm del eje central.
+- Lugar: **Autódromo Interlomas**. Pits = garaje con cerchas metálicas, carros de herramientas rojos, piso de concreto, puerta abierta hacia la pista con cerros verdes; sol bajo cálido entrando por la puerta.
+
+## La IA tiende a dibujar el GR Yaris MK1 (2020). Señales de que se fue a MK1
+Emblema Toyota en el portalón · insignia "GR YARIS" duplicada · luz central en el difusor · frente redondeado · toma de aire inventada DETRÁS de la rueda delantera · look de caricatura/CGI.
+El MK2 real: barra de luz trasera roja continua; "GR-FOUR" (izq.) y "GR YARIS" (der.) en el portalón; intercooler grande con malla de panal y "GR-FOUR" al frente; **aletas solo en el parachoques delantero, DELANTE de la rueda**; difusor negro brillante con malla de panal entre las colas.
+
+## Reglas de Gabo (OBLIGATORIAS)
+1. **Siempre mostrar el prompt + costo exacto antes de generar.** Nada se genera sin "dale"/"ok".
+2. Revisar los skills del repo antes de escribir prompts.
+3. Realismo profesional. **Medidas reales** (metros/cm), nunca "más cerca".
+4. **Sin motion blur añadido, sin transiciones, cortes secos.**
+5. Video: **solo Happy Wan** (Seedance es muy caro).
+6. **Gabo es el director**: si corrige geometría, distancia o luz, se sigue tal cual.
+7. **Modo ahorro (desde el 15-dic):** Claude prepara prompt + imágenes de referencia; Gabo genera en la web de Higgsfield. Claude genera solo si Gabo lo pide.
+8. Planos de detalle: cámara a **menos de 1 m** del detalle (Gabo pidió 0,9 m para la rueda y para el escape).
+
+## Lección central (lo que más costó aprender)
+**El realismo viene de píxeles reales.**
+- Lo que funciona: editar fotos/cuadros reales del auto cambiando solo fondo y luz (P1c, 1A) o usar recortes reales (1B); o generar con Nano Banana 3 usando como referencias **la escena aprobada + la foto real del auto del mismo lado + block map geométrico al final** (toma 2 escape: salió como foto).
+- Lo que falla: pedirle al modelo un ángulo nuevo del auto "desde cero" → se va a MK1 y queda plástico/caricatura. Mapas de bloqueo dibujados por IA (Nano Banana) NO mueven la cámara: copian el encuadre y giran el auto. **El block map se renderiza con código** (ver `blocking/render_blockmap.js`).
+- Recortes de estudio sueltos (estilo Porsche) fueron rechazados: no son una escena, no tienen calidad de marca.
+
+## Storyboard (~12 s, cortes secos)
+| Toma | Qué | Estado |
+|---|---|---|
+| 1A | Foco delantero derecho + borde del capó. Cámara a 1 m, a la altura del foco, dolly lateral 10–15 cm; franja de sol cruza el borde del capó | ✅ imagen `4ccc298c` (desde recorte `5e6a7cf9`), video `bfec428d` (bien: foco intacto, franja de sol) |
+| 1B | Rueda delantera derecha, diagonal 45°, a 0,9 m, cámara 0,38 m de alto, trompa casi afuera | Imagen = recorte real 16:9 `54f4dc27` (rueda_real_16x9_IMG_1299.jpg). **Video pendiente** (push-in lento, 3 s) |
+| 1C | 3/4 trasero en pits: se enciende la barra de luz y el motor | ✅ video `a66a965b` (Gabo: "está bien, se enciende, suena, se ve el humo"; sonido no es el real → se edita) |
+| 2 | Escape en pits recién encendido: humo + acelerada | Imagen ✅ `dfe305d0`. Video v1 `58c9e864` (bien, humo; **falta que el auto se mueva al acelerar**). **v2 pendiente** con prompt nuevo (`prompts/toma2_escape.md`) |
+| 3 | Pista: rueda trasera en curva derecha | Pendiente. Decidir: rueda izq. sobre piano azul/blanco vs rueda der. sin tocar. Placa curva: Element `9c0d6e4c` (upscale `2fb67d63`) |
+| 4 | Pista: el auto pasa sobre una cámara a ras de suelo | Pendiente. **Falta foto real a ras de suelo** (celular en el piso mirando bajo el parachoques) |
+Después: upscales, montaje, color parejo, **sonido real del motor desde los videos de Gabo**.
+
+## Método que funciona (pipeline por toma)
+1. **Block map geométrico** con el mundo de abajo (código en `blocking/`), cámara con medidas reales → Gabo lo aprueba (es gratis).
+2. **Imagen** Nano Banana 3 (`nano_banana_3`, 2k, 16:9, **0,75 cr**). Referencias EN ORDEN: (1) escena aprobada (P1c), (2) foto real del auto del mismo lado, (3) block map AL FINAL como "position reference only" (sin nombrar su estilo de dibujo).
+3. **Video** Happy Wan (`happy_wan`, start image = imagen aprobada, 3 s, 720p, 16:9, audio, **6 cr**) con la estructura del skill: START FRAME / STYLE, CAMERA AND CONTINUITY / ACTION TIMING / AUDIO / HOLD FOR THE FULL TIMELINE.
+4. Revisar cuadro a cuadro (contacto de 6 cuadros) antes de mostrar.
+
+## Mundo del block map (garaje de pits)
+- Ejes: x = ancho, y = fondo (hacia la puerta), z = alto. Garaje 7 × 11 m, alto 4,2 m. Puerta en y = 11, de x = 2,6 a 6,4 m, alto 3,3 m.
+- Auto recto hacia la puerta (th = 0). Centro del parachoques trasero en (3,2 ; 6,9). Trompa en el umbral (y ≈ 10,9).
+- Coordenadas del auto: `CP(l, s, z)` con l = metros desde la cola hacia adelante, s = lateral (+ = lado derecho), z = alto.
+- **Cámara 1B** (aprobada, `63aeebd8`): 0,9 m de la rueda delantera derecha (l = 3,21), 45° atrás-afuera, h = 0,38 m, yaw 17°, fov 80°, horizonte a 0,47·H.
+- **Cámara escape** (aprobada, `1a6b3141`): 0,9 m de la cola derecha (l = −0,04 ; s = +0,62 ; z = 0,27), 45° atrás-afuera → cámara en (4,456 ; 6,224 ; 0,40), mira a 118°, fov 60°.
+
+## IDs Higgsfield (cuenta `user_3MJAAH8htOjy7XpdkQkaG4ZDfOZ`)
+URLs públicas: resultados `https://d8j0ntlcm91z4.cloudfront.net/user_3MJAAH8htOjy7XpdkQkaG4ZDfOZ/hf_<fecha>_<hora>_<jobid>...`; subidas `https://d2ol7oe51mr4n9.cloudfront.net/user_3MJAAH8htOjy7XpdkQkaG4ZDfOZ/<media_id>.<ext>`.
+
+**Auto**
+- Element "GR Yaris": `8cc6a04d-842b-4011-b75d-8ff52bd5de26` (hoja 4K `543b2ffe` aprobada + 5 vistas limpias + rueda `bcfc1726`).
+- Vistas limpias de estudio (de fotos reales): perfil `788b2baf-faeb-47fa-b34d-82b39b847d26`, frente `1c88d6d5-db45-4929-accd-d4eabe995c56`, trasera `bac29b22-1d27-467d-a8ce-8af9530c2ebc`, 3/4 delantero `e80451cd-8450-4d5e-9259-f5cf4e2f7697`, 3/4 trasero `f0b1321e`.
+- Fotos reales subidas (media_input): IMG_1300 `b0089579-9a67-419d-8e50-7f59f015b62b` (3/4 del. der.), 1301 `6103934e-69b2-443b-9e63-af60502be366` (perfil der.), 1302 `c7ea650d-87ce-4dee-b6ec-02508e578d4f`, 1303 `998721c5-b247-417c-8725-bebf868c933c` (3/4 tras. der.), 1304 `bfad569e-e2ec-4b49-96f5-ea9ca843e3c1` (trasera), 1305 `36a0328c-0964-410a-b2e3-8a5201327492` (3/4 tras. izq.), 1306 `1861a02e-7846-426c-aa1b-0d1ee4450000` (perfil izq.), 1307 `f332d94a-dadd-413e-809c-2ece879e2d9b` (rueda del. izq. de cerca), 1308 `bcfc1726-571f-44e8-8e27-1057cbf2fe43` (rueda), 1309 `9d010976-98ab-4881-ab90-350f7971af62` (esquina del. izq.), 1310 `caa922cd-5143-4ba9-a223-324cc53c881c` (3/4 del. izq. alto), 1311 `4d8b5c7b-5320-4e18-adca-c0d205558644` (frente). Copias en `fotos_auto/`.
+- Cuadros reales de sus videos (4K 60 fps vertical): escape `c03bb78b-b026-4ff7-9023-34e2eaef9bd1` (IMG_1297), foco `d83acc36-ee8f-43c3-8762-2522e9a06b59` (IMG_1293), rueda `97dbd035-1ff0-43d7-a13b-fa79ab161122` (IMG_1299), trasera der. `f53819ab-a86c-4630-890b-5519d5ddb04b` (IMG_1298).
+
+**Escenarios**
+- Pits: placa L1 `3fdc28eb`, contraplano L1b `d1d07bbb`, Element `96b4bce7`. Block map pits v2 (trazado) `544e4c7a-6a2e-47b7-b483-34b915a49e8b`.
+- **P1c (master de pits, aprobado: "se ve una foto real")**: job `d1eb7ebd` · subida `e81bab06-697e-4d79-a8a8-3128a9fc39f3`. Es también el start de la 1C.
+- Recta: Element `96844167` (job `873df9a6`). Curva: Element `9c0d6e4c` (upscale `2fb67d63`). Curva real IMG_1378 `51479e4c-51d9-4f4d-be8e-7361b0fe651c`.
+- Prensa (OTRO auto: pintura brillante, llantas negras, colas cromadas → **nunca como referencia del auto**; solo lugar y placa GR): IMG_1384 placa GR `e1fd732c-1a07-4d7c-8233-c271513a1653`, IMG_1381 `61c1d7fe-9e3d-44ef-ad17-ab6f04f77f13`, IMG_1382 `8d328e92-c8b8-4021-ad89-1ea0fd605ca7`.
+
+**Tomas**
+- 1A imagen `4ccc298c` · recorte `5e6a7cf9-1923-4046-acb6-cf8f01b19775` · video `bfec428d-0530-45eb-90f3-5150afd3e982`.
+- 1B recorte real `54f4dc27-a303-457b-97a5-a79aab15641c` · block map geométrico `63aeebd8-f238-43d6-8793-babb4a1df005` (diagonal generada `f7581eaa` quedó "caricaturesca": descartada).
+- 1C video `a66a965b-19f1-4989-956e-185cfd6ed6c1`. (Video `05fa058a` con corte a un foco inventado: descartado.)
+- 2 escape: block map 90 cm `1a6b3141-3a1b-45d6-92eb-aa85b1951bec` (Element `9cf177e5-dd22-48e0-9012-ef93ed1da7c0`), amplio `c912c30d-5d68-4168-8693-57d98d0eceef`, zoom `94601229-6980-47d7-aed7-b8054073bfa1` · imagen `dfe305d0-0370-4a10-9a68-1c5ee4a511ec` (copia en `imagenes_clave/`) · video v1 `58c9e864-b7c6-40d6-9450-e23b82e99012`.
+
+**Otros**
+- Doc de preproducción (Claude Docs): artifact `fed405c9-873f-47e4-be99-2a567ea121a0` (rev 66).
+- Saldo aprox. **326 cr** (15-dic 15:20).
+- 3D por IA cotizado: Hunyuan3D v3 con 4 vistas = **19 cr** (sin PBR, 100k caras) / 23 cr (PBR, 300k). Plan: frente 1311 + perfil der. 1301 + trasera 1304 + perfil izq. 1306 (limpiar fondo 0,75 cr). Pendiente de OK.
+
+## Trucos técnicos (ahorran horas)
+- El sandbox de Claude **no llega** al CDN ni al host de subida de Higgsfield. Usar el **navegador integrado** del desktop: dibujar en canvas → `canvas.toBlob` → `fetch(upload_url, {method:'PUT', headers:{'Content-Type':'image/png','If-None-Match':'*'}})` → `media_confirm`.
+- **Lo que se sube por MCP NO aparece en "Uploads" de la web de Higgsfield.** Opciones: crear un Element con esa media (sí aparece), darle a Gabo el link directo del CDN, o generar por MCP (los resultados sí aparecen en su historial).
+- Happy Wan: start_image/end_image **no** se combinan con referencias. Los fallos genéricos se **reembolsan solos** (verificado). No relanzar mientras un job sigue "in progress" (cobra otra vez).
+- El visor del navegador integrado estira la imagen 1,33× en vertical: para revisar un canvas 800×450 usar zoom de la región [0,0,800,600].
+- El sandbox no tiene red hacia Higgsfield; el `device_bash` del Mac tampoco.
+
+## Para el modelo 3D (camino de calidad de marca)
+- Gabo NO quiere comprar el modelo (CGTrader USD 34,90). Opciones gratis: **Scaniverse** (escaneo en vivo caminando alrededor del auto; exporta OBJ/FBX/GLB/USDZ) cuando esté con el auto y sin sol directo; KIRI free (subir fotos del carrete es Pro).
+- Blender local en su MacBook Air (Apple Silicon). Para conectar Claude con Blender: instalar el MCP "Higgsfield use Blender" (`fnf-blender-mcp@latest`) desde **Claude Desktop → Code → Local** (no desde el chat). Alternativa: Claude escribe scripts bpy y Gabo los corre en la pestaña Scripting.
+
+## Siguiente paso inmediato
+1. Gabo genera el **video v2 del escape** con `prompts/toma2_escape.md` (versión "con movimiento").
+2. Video de la **1B** (rueda real, push-in lento).
+3. Decidir toma 3 y conseguir foto a ras de suelo para la 4.
