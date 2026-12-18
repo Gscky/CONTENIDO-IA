@@ -115,3 +115,4 @@ URLs públicas: resultados `https://d8j0ntlcm91z4.cloudfront.net/user_3MJAAH8htO
 1. Video de la **1B** (rueda real, push-in lento).
 2. Decidir toma 3 y conseguir foto a ras de suelo para la 4 (usar el mismo método que la toma 2: block map por código → Nano Banana 3 con escena + foto real + mapa → Happy Wan).
 3. Montaje de la escena A (1A → 1B → 1C → 2) con el sonido real del motor.
+- **Escape PRO (18-dic):** render brazo media `be2b5c21-5828-4045-8397-045236971572` → imagen NB3 `0f6a9008-9131-4c88-89ca-0edd9ffc857d` (ambas ruedas barridas, humo). Saldo ≈76,45 cr.
