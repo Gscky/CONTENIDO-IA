@@ -12,7 +12,8 @@ Este archivo es para que otra cuenta de Claude siga exactamente donde quedamos. 
 - **Fotos reales con placa GR:** IMG_1303 `c8ce7e98-7455-4f79-b666-5ddf0cac963d`, IMG_1310 `a3a245ee-fc17-4be2-89fe-99cdb40d7019`. Referencias de lugar sin torre: recta `c152a407-9b88-4a65-bc7c-cb35cb364124`, curva `efd87772-70d5-44bd-99c7-52ea057c29c6`.
 - **Limitación:** el sandbox no llega al CDN de Higgsfield (no se pueden ver ni descargar resultados) y el navegador está desconectado; Gabo revisa. Fotos de terceros se suben con `media_upload_widget`, nunca al repo público.
 - **Videos del montaje (18-dic):** pits volante (pantalla apagada, imagen `6cf68b10-818a-4b98-9c61-71f9d10c3e81`) → video `25ffbade-326a-439a-a9ce-1e89aa7fc72d` ✅ revisado cuadro a cuadro · pits cabecera → video `dcb32765-7202-4975-8cd8-180310e59c62` ✅. Ahora se pueden revisar resultados abriendo el CDN en el navegador integrado del computador de Gabo.
-- Saldo ≈ 130,4 cr.
+- **Videos 3–9 (18-dic, 720p 2 s):** piano `363e8dea-7072-420a-a95b-7425167a5535` · capó `1885ed16-b48c-42b2-b347-ff6073d70b43` · parrilla `ff8f40bf-291a-4412-8817-f68bf395cbf9` · rueda trasera `2ba3b967-c935-4619-96a7-0f8fd83f5e68` · escape `ecd19d5d-3f87-4096-836e-3d9c23a4e821` · tapabarro `aac510bc-2770-417c-aa56-7a19e0122207` · cola tipo Porsche `29b9dad4-6e60-413b-8bb3-bcb64b27758b`. Orden del montaje: volante → cabecera → piano → capó → parrilla → rueda → escape → tapabarro → cola. Prompts en `prompts/videos_3a9.md`.
+- Saldo ≈ 102,4 cr.
 
 ## Quién y qué
 - Gabo (Chile) arma con Luca un estudio de contenido con IA. Herramienta: **Higgsfield** (MCP). Hablar en español de Chile, simple y directo. "Fixfield" = Higgsfield.
