@@ -29,20 +29,6 @@
  },
  {
   "n": 3,
-  "name": "Tacómetro (barra sube)",
-  "img": "e63b081f-9aa3-4fe1-acc0-7db8980412af",
-  "ok": "por confirmar",
-  "use": "0,8 s",
-  "int": true,
-  "cam": "Camera locked to the dashboard on a 50 mm-equivalent lens, about 47° diagonal field of view, with only the fine vibration of a running engine.",
-  "light": "LIGHT AND TEXTURE: dark cabin, the instrument display glowing; soft reflections on the cluster hood.",
-  "action": "ACTION TIMING: 0–0.3 s — steady. 0.3–1.2 s — the engine is revved: the segments of the tachometer bar fill smoothly along the arc up into the red zone near 7. 1.2–2.0 s — the bar falls back to about 4. Every number on the display stays fixed.",
-  "audio": "AUDIO: a sharp three-cylinder rev from inside the cabin; no music, no voice.",
-  "extra": "only the tachometer bar and its glow move.",
-  "prompt": "START FRAME: @Image 1 is the exact first frame.\nSTYLE, CAMERA AND CONTINUITY: photoreal automotive film, understated documentary realism, realistic exposure, neutral colour, subtle 35mm grain. One continuous 2-second take that opens exactly on the start frame; no cuts, no transitions, no added blur effects. Camera locked to the dashboard on a 50 mm-equivalent lens, about 47° diagonal field of view, with only the fine vibration of a running engine.\nLIGHT AND TEXTURE: dark cabin, the instrument display glowing; soft reflections on the cluster hood.\nACTION TIMING: 0–0.3 s — steady. 0.3–1.2 s — the engine is revved: the segments of the tachometer bar fill smoothly along the arc up into the red zone near 7. 1.2–2.0 s — the bar falls back to about 4. Every number on the display stays fixed.\nAUDIO: a sharp three-cylinder rev from inside the cabin; no music, no voice.\nHOLD FOR THE FULL TIMELINE: every material, stitching, badge and marking stays exactly as in the start frame; no new lettering; only the tachometer bar and its glow move."
- },
- {
-  "n": 4,
   "name": "Capó (estilo Porsche)",
   "img": "57524078-7cb0-414f-b38a-70982ba9b446",
   "ok": "aprobada",
@@ -55,7 +41,7 @@
   "prompt": "START FRAME: @Image 1 is the exact first frame.\nSTYLE, CAMERA AND CONTINUITY: photoreal automotive film shot on a real camera, understated documentary realism, realistic exposure, neutral colour, subtle 35mm grain. One continuous 2-second take that opens exactly on the start frame; no cuts, no transitions, no added blur effects, only the natural motion blur and focus falloff a real camera records. Camera rigidly mounted on the car at the front, 28 mm-equivalent lens, about 75° diagonal field of view, keeping the same 20° dutch angle as the start frame; the bonnet and emblem stay locked in frame.\nLIGHT AND TEXTURE: low warm late-afternoon sun, hard shadows, key-to-fill about 3:1. Matte grey wrap with a soft satin sheen, forged-carbon roof weave, carbon mirrors, light champagne-bronze 10-spoke wheels, red calipers, soot-darkened stainless exhaust tips.\nPHYSICS: 1.28-tonne hatchback at constant speed in a straight line; the body moves only a few millimetres on its springs.\nENVIRONMENT: the same track as the start frame, asphalt, kerbs and green hills; the car runs counterclockwise; no timing tower anywhere.\nACTION TIMING: 0–2.0 s — the car drives straight at about 120 km/h; the asphalt visible at the edge of the frame streams past with natural motion blur; small road vibration through the body.\nAUDIO: engine at steady high revs and wind; no music, no voice.\nHOLD FOR THE FULL TIMELINE: same hatchback, colour, wheels and white GR plate card as the start frame, real proportions; no added text, logos, people or tower; any driver wears a black helmet in the left seat and there is no passenger."
  },
  {
-  "n": 5,
+  "n": 4,
   "name": "Parrilla / intercooler",
   "img": "58cf3db3-94a3-4a0b-9e38-261861d4f1d3",
   "ok": "aprobada",
@@ -68,9 +54,9 @@
   "prompt": "START FRAME: @Image 1 is the exact first frame.\nSTYLE, CAMERA AND CONTINUITY: photoreal automotive film shot on a real camera, understated documentary realism, realistic exposure, neutral colour, subtle 35mm grain. One continuous 2-second take that opens exactly on the start frame; no cuts, no transitions, no added blur effects, only the natural motion blur and focus falloff a real camera records. Camera on a tracking vehicle driving ahead of the car at the same speed, 50 mm-equivalent lens, about 47° diagonal field of view, with a gentle handheld float.\nLIGHT AND TEXTURE: low warm late-afternoon sun, hard shadows, key-to-fill about 3:1. Matte grey wrap with a soft satin sheen, forged-carbon roof weave, carbon mirrors, light champagne-bronze 10-spoke wheels, red calipers, soot-darkened stainless exhaust tips.\nPHYSICS: 1.28-tonne car at constant speed; the nose rises and dips a few millimetres over the road surface.\nENVIRONMENT: the same track as the start frame, asphalt, kerbs and green hills; the car runs counterclockwise; no timing tower anywhere.\nACTION TIMING: 0–2.0 s — the car holds its place in frame at about 110 km/h; the honeycomb grille and intercooler stay sharp while the road beneath streams toward the camera.\nAUDIO: intake roar and engine; no music, no voice.\nHOLD FOR THE FULL TIMELINE: same hatchback, colour, wheels and white GR plate card as the start frame, real proportions; no added text, logos, people or tower; any driver wears a black helmet in the left seat and there is no passenger."
  },
  {
-  "n": 6,
+  "n": 5,
   "name": "Rueda trasera girando",
-  "img": "07f6858a-af80-480f-9b77-bb7de6ada31c",
+  "img": "791ffa65-45b1-4052-b206-5cc80c59cfea",
   "ok": "por confirmar",
   "use": "0,7 s",
   "int": false,
@@ -81,7 +67,7 @@
   "prompt": "START FRAME: @Image 1 is the exact first frame.\nSTYLE, CAMERA AND CONTINUITY: photoreal automotive film shot on a real camera, understated documentary realism, realistic exposure, neutral colour, subtle 35mm grain. One continuous 2-second take that opens exactly on the start frame; no cuts, no transitions, no added blur effects, only the natural motion blur and focus falloff a real camera records. Camera on a tracking vehicle alongside the car at the same speed, 0.9 m from the wheel, 35 mm-equivalent lens, about 63° diagonal field of view.\nLIGHT AND TEXTURE: low warm late-afternoon sun, hard shadows, key-to-fill about 3:1. Matte grey wrap with a soft satin sheen, forged-carbon roof weave, carbon mirrors, light champagne-bronze 10-spoke wheels, red calipers, soot-darkened stainless exhaust tips.\nPHYSICS: the tyre rolls without slipping; the wheel rotation matches the road speed; the suspension makes small movements over the surface.\nENVIRONMENT: the same track as the start frame, asphalt, kerbs and green hills; the car runs counterclockwise; no timing tower anywhere.\nACTION TIMING: 0–2.0 s — the rear wheel stays fixed in frame while it spins fast at about 120 km/h road speed: the spokes smear into a natural rotational blur, the red caliper stays still and sharp, the asphalt streams past below.\nAUDIO: tyre roar and engine; no music, no voice.\nHOLD FOR THE FULL TIMELINE: same hatchback, colour, wheels and white GR plate card as the start frame, real proportions; no added text, logos, people or tower; any driver wears a black helmet in the left seat and there is no passenger."
  },
  {
-  "n": 7,
+  "n": 6,
   "name": "Escape en recta",
   "img": "7fe38c52-615b-4dcb-8b4a-76cf9aded742",
   "ok": "aprobada",
@@ -94,7 +80,7 @@
   "prompt": "START FRAME: @Image 1 is the exact first frame.\nSTYLE, CAMERA AND CONTINUITY: photoreal automotive film shot on a real camera, understated documentary realism, realistic exposure, neutral colour, subtle 35mm grain. One continuous 2-second take that opens exactly on the start frame; no cuts, no transitions, no added blur effects, only the natural motion blur and focus falloff a real camera records. Camera on a tracking vehicle low behind the rear corner at the same speed, keeping the start-frame angle, 35 mm-equivalent lens, about 63° diagonal field of view.\nLIGHT AND TEXTURE: low warm late-afternoon sun, hard shadows, key-to-fill about 3:1. Matte grey wrap with a soft satin sheen, forged-carbon roof weave, carbon mirrors, light champagne-bronze 10-spoke wheels, red calipers, soot-darkened stainless exhaust tips.\nPHYSICS: under acceleration the rear squats a few millimetres; the body vibrates slightly.\nENVIRONMENT: the same track as the start frame, asphalt, kerbs and green hills; the car runs counterclockwise; no timing tower anywhere.\nACTION TIMING: 0–2.0 s — the car accelerates down the straight at about 100 km/h; heat shimmer trembles behind the exhaust tip; no flames; the road streams past.\nAUDIO: deep exhaust note rising with revs; no music, no voice.\nHOLD FOR THE FULL TIMELINE: same hatchback, colour, wheels and white GR plate card as the start frame, real proportions; no added text, logos, people or tower; any driver wears a black helmet in the left seat and there is no passenger."
  },
  {
-  "n": 8,
+  "n": 7,
   "name": "Tapabarro (insignia)",
   "img": "f2fde568-38da-40ad-81ce-edd784e44b0c",
   "ok": "por confirmar",
@@ -107,7 +93,7 @@
   "prompt": "START FRAME: @Image 1 is the exact first frame.\nSTYLE, CAMERA AND CONTINUITY: photoreal automotive film shot on a real camera, understated documentary realism, realistic exposure, neutral colour, subtle 35mm grain. One continuous 2-second take that opens exactly on the start frame; no cuts, no transitions, no added blur effects, only the natural motion blur and focus falloff a real camera records. Camera on a tracking vehicle alongside at the same speed, 50 mm-equivalent lens, about 47° diagonal field of view.\nLIGHT AND TEXTURE: low warm late-afternoon sun, hard shadows, key-to-fill about 3:1. Matte grey wrap with a soft satin sheen, forged-carbon roof weave, carbon mirrors, light champagne-bronze 10-spoke wheels, red calipers, soot-darkened stainless exhaust tips.\nPHYSICS: constant speed; the body moves a few millimetres on its springs.\nENVIRONMENT: the same track as the start frame, asphalt, kerbs and green hills; the car runs counterclockwise; no timing tower anywhere.\nACTION TIMING: 0–2.0 s — the fender badge stays sharp and fixed in frame while the background streams past with natural motion blur at about 110 km/h.\nAUDIO: engine and wind; no music, no voice.\nHOLD FOR THE FULL TIMELINE: same hatchback, colour, wheels and white GR plate card as the start frame, real proportions; no added text, logos, people or tower; any driver wears a black helmet in the left seat and there is no passenger."
  },
  {
-  "n": 9,
+  "n": 8,
   "name": "Piano a ras de suelo",
   "img": "4bad6aa1-a5ee-4fa0-bec6-ede33523774a",
   "ok": "aprobada",
@@ -120,7 +106,7 @@
   "prompt": "START FRAME: @Image 1 is the exact first frame.\nSTYLE, CAMERA AND CONTINUITY: photoreal automotive film shot on a real camera, understated documentary realism, realistic exposure, neutral colour, subtle 35mm grain. One continuous 2-second take that opens exactly on the start frame; no cuts, no transitions, no added blur effects, only the natural motion blur and focus falloff a real camera records. Camera fixed on the ground next to the kerb, 24 mm-equivalent lens, about 84° diagonal field of view; it does not move.\nLIGHT AND TEXTURE: low warm late-afternoon sun, hard shadows, key-to-fill about 3:1. Matte grey wrap with a soft satin sheen, forged-carbon roof weave, carbon mirrors, light champagne-bronze 10-spoke wheels, red calipers, soot-darkened stainless exhaust tips.\nPHYSICS: 1.28-tonne car; the tyre deforms slightly on the kerb edge and the body lifts a few centimetres on that side.\nENVIRONMENT: the same track as the start frame, asphalt, kerbs and green hills; the car runs counterclockwise; no timing tower anywhere.\nACTION TIMING: 0–2.0 s — the car continues in the direction it already points in the start frame at about 90 km/h; its wheel rides over the kerb, the suspension compresses and rebounds, and the car leaves the frame.\nAUDIO: the drumming of the tyre on the kerb and the engine passing by; no music, no voice.\nHOLD FOR THE FULL TIMELINE: same hatchback, colour, wheels and white GR plate card as the start frame, real proportions; no added text, logos, people or tower; any driver wears a black helmet in the left seat and there is no passenger."
  },
  {
-  "n": 10,
+  "n": 9,
   "name": "Pasada (vidrios oscuros)",
   "img": "9150310a-b44c-4bac-a8d6-6b602bb3f121",
   "ok": "por confirmar",
@@ -133,7 +119,7 @@
   "prompt": "START FRAME: @Image 1 is the exact first frame.\nSTYLE, CAMERA AND CONTINUITY: photoreal automotive film shot on a real camera, understated documentary realism, realistic exposure, neutral colour, subtle 35mm grain. One continuous 2-second take that opens exactly on the start frame; no cuts, no transitions, no added blur effects, only the natural motion blur and focus falloff a real camera records. Trackside camera on a tripod head, 50 mm-equivalent lens, about 47° diagonal field of view, panning smoothly with the car.\nLIGHT AND TEXTURE: low warm late-afternoon sun, hard shadows, key-to-fill about 3:1. Matte grey wrap with a soft satin sheen, forged-carbon roof weave, carbon mirrors, light champagne-bronze 10-spoke wheels, red calipers, soot-darkened stainless exhaust tips.\nPHYSICS: constant speed; wheels rotate to match the road speed.\nENVIRONMENT: the same track as the start frame, asphalt, kerbs and green hills; the car runs counterclockwise; no timing tower anywhere.\nACTION TIMING: 0–2.0 s — the car passes at about 140 km/h; the windows stay dark; the background streams with natural motion blur.\nAUDIO: engine passing with a Doppler shift; no music, no voice.\nHOLD FOR THE FULL TIMELINE: same hatchback, colour, wheels and white GR plate card as the start frame, real proportions; no added text, logos, people or tower; any driver wears a black helmet in the left seat and there is no passenger."
  },
  {
-  "n": 11,
+  "n": 10,
   "name": "Cola lateral",
   "img": "af622d4b-71f6-479f-bdfd-fa9bce1442af",
   "ok": "por confirmar",
@@ -146,20 +132,7 @@
   "prompt": "START FRAME: @Image 1 is the exact first frame.\nSTYLE, CAMERA AND CONTINUITY: photoreal automotive film shot on a real camera, understated documentary realism, realistic exposure, neutral colour, subtle 35mm grain. One continuous 2-second take that opens exactly on the start frame; no cuts, no transitions, no added blur effects, only the natural motion blur and focus falloff a real camera records. Camera on a tracking vehicle beside the rear corner at the same speed, 50 mm-equivalent lens, about 47° diagonal field of view.\nLIGHT AND TEXTURE: low warm late-afternoon sun, hard shadows, key-to-fill about 3:1. Matte grey wrap with a soft satin sheen, forged-carbon roof weave, carbon mirrors, light champagne-bronze 10-spoke wheels, red calipers, soot-darkened stainless exhaust tips.\nPHYSICS: constant speed; small body movements on the springs.\nENVIRONMENT: the same track as the start frame, asphalt, kerbs and green hills; the car runs counterclockwise; no timing tower anywhere.\nACTION TIMING: 0–2.0 s — the full-width red tail light bar stays sharp in frame while the track streams past at about 110 km/h.\nAUDIO: exhaust and wind; no music, no voice.\nHOLD FOR THE FULL TIMELINE: same hatchback, colour, wheels and white GR plate card as the start frame, real proportions; no added text, logos, people or tower; any driver wears a black helmet in the left seat and there is no passenger."
  },
  {
-  "n": 12,
-  "name": "Cresta a 150–170 km/h",
-  "img": "b6ab624d-b057-4682-936f-77ae72511dd0",
-  "ok": "aprobada",
-  "use": "0,8 s",
-  "int": false,
-  "cam": "Trackside handheld camera, 70 mm-equivalent lens, about 35° diagonal field of view, panning hard to follow the car with natural shake.",
-  "action": "ACTION TIMING: 0–2.0 s — the car crests the rise at about 160 km/h; at the top the suspension unloads and the body rises a few centimetres, then settles as it drops away.",
-  "physics": "PHYSICS: 1.28-tonne car; the springs extend over the crest and compress on landing; wheels keep turning at road speed.",
-  "audio": "AUDIO: engine near the limiter and wind; no music, no voice.",
-  "prompt": "START FRAME: @Image 1 is the exact first frame.\nSTYLE, CAMERA AND CONTINUITY: photoreal automotive film shot on a real camera, understated documentary realism, realistic exposure, neutral colour, subtle 35mm grain. One continuous 2-second take that opens exactly on the start frame; no cuts, no transitions, no added blur effects, only the natural motion blur and focus falloff a real camera records. Trackside handheld camera, 70 mm-equivalent lens, about 35° diagonal field of view, panning hard to follow the car with natural shake.\nLIGHT AND TEXTURE: low warm late-afternoon sun, hard shadows, key-to-fill about 3:1. Matte grey wrap with a soft satin sheen, forged-carbon roof weave, carbon mirrors, light champagne-bronze 10-spoke wheels, red calipers, soot-darkened stainless exhaust tips.\nPHYSICS: 1.28-tonne car; the springs extend over the crest and compress on landing; wheels keep turning at road speed.\nENVIRONMENT: the same track as the start frame, asphalt, kerbs and green hills; the car runs counterclockwise; no timing tower anywhere.\nACTION TIMING: 0–2.0 s — the car crests the rise at about 160 km/h; at the top the suspension unloads and the body rises a few centimetres, then settles as it drops away.\nAUDIO: engine near the limiter and wind; no music, no voice.\nHOLD FOR THE FULL TIMELINE: same hatchback, colour, wheels and white GR plate card as the start frame, real proportions; no added text, logos, people or tower; any driver wears a black helmet in the left seat and there is no passenger."
- },
- {
-  "n": 13,
+  "n": 11,
   "name": "Cenital",
   "img": "813b82e5-95d3-416b-a2a6-8ecb106525f6",
   "ok": "aprobada",
@@ -172,7 +145,7 @@
   "prompt": "START FRAME: @Image 1 is the exact first frame.\nSTYLE, CAMERA AND CONTINUITY: photoreal automotive film shot on a real camera, understated documentary realism, realistic exposure, neutral colour, subtle 35mm grain. One continuous 2-second take that opens exactly on the start frame; no cuts, no transitions, no added blur effects, only the natural motion blur and focus falloff a real camera records. Drone straight overhead, 24 mm-equivalent lens, about 84° diagonal field of view, flying to follow the car at the same speed so it stays centred.\nLIGHT AND TEXTURE: low warm late-afternoon sun, hard shadows, key-to-fill about 3:1. Matte grey wrap with a soft satin sheen, forged-carbon roof weave, carbon mirrors, light champagne-bronze 10-spoke wheels, red calipers, soot-darkened stainless exhaust tips.\nPHYSICS: constant speed; wheels rotate at road speed.\nENVIRONMENT: the same track as the start frame, asphalt, kerbs and green hills; the car runs counterclockwise; no timing tower anywhere.\nACTION TIMING: 0–2.0 s — the car runs along the track at about 130 km/h in the counterclockwise direction; the asphalt and kerbs stream under it; its hard shadow travels with it.\nAUDIO: distant engine and wind; no music, no voice.\nHOLD FOR THE FULL TIMELINE: same hatchback, colour, wheels and white GR plate card as the start frame, real proportions; no added text, logos, people or tower; any driver wears a black helmet in the left seat and there is no passenger."
  },
  {
-  "n": 14,
+  "n": 12,
   "name": "Cola (estilo Porsche, cierre)",
   "img": "03156f12-3212-4640-b359-22fba1d6d36e",
   "ok": "aprobada",

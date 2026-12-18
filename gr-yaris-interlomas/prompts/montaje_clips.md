@@ -1,31 +1,29 @@
 # GR Yaris · Interlomas — lista final de clips (Happy Wan)
 
-Modelo: **Happy Wan** · start image = imagen aprobada · **2 s · 720p · 16:9 · audio** · **4 cr por clip**. En el montaje cada clip se corta a menos de 1 s, cortes secos.
+Modelo: **Happy Wan** · start image = imagen aprobada · **2 s · 720p · 16:9 · audio** · **4 cr por clip**. Cortes < 1 s.
 
-Descartadas: modo TRACK, POV manejando, entrada a la curva. En stand by: curva Interlomas (foto real).
+Descartadas: modo TRACK, POV manejando, entrada a la curva, tacómetro, cresta con torre. Stand by: curva Interlomas (foto real).
 
-| # | Toma | Imagen | Estado | Uso en montaje |
+| # | Toma | Imagen | Estado | Uso |
 |---|---|---|---|---|
 | 1 | Pits · volante | `0e3fdaf2` | aprobada | 0,9 s |
 | 2 | Pits · cabecera GR | `1ffa203f` | aprobada | 0,9 s |
-| 3 | Tacómetro (barra sube) | `e63b081f` | por confirmar | 0,8 s |
-| 4 | Capó (estilo Porsche) | `57524078` | aprobada | 0,8 s |
-| 5 | Parrilla / intercooler | `58cf3db3` | aprobada | 0,7 s |
-| 6 | Rueda trasera girando | `07f6858a` | por confirmar | 0,7 s |
-| 7 | Escape en recta | `7fe38c52` | aprobada | 0,7 s |
-| 8 | Tapabarro (insignia) | `f2fde568` | por confirmar | 0,6 s |
-| 9 | Piano a ras de suelo | `4bad6aa1` | aprobada | 0,6 s |
-| 10 | Pasada (vidrios oscuros) | `9150310a` | por confirmar | 0,6 s |
-| 11 | Cola lateral | `af622d4b` | por confirmar | 0,6 s |
-| 12 | Cresta a 150–170 km/h | `b6ab624d` | aprobada | 0,8 s |
-| 13 | Cenital | `813b82e5` | aprobada | 0,8 s |
-| 14 | Cola (estilo Porsche, cierre) | `03156f12` | aprobada | 1,0 s |
+| 3 | Capó (estilo Porsche) | `57524078` | aprobada | 0,8 s |
+| 4 | Parrilla / intercooler | `58cf3db3` | aprobada | 0,7 s |
+| 5 | Rueda trasera girando | `791ffa65` | por confirmar | 0,7 s |
+| 6 | Escape en recta | `7fe38c52` | aprobada | 0,7 s |
+| 7 | Tapabarro (insignia) | `f2fde568` | por confirmar | 0,6 s |
+| 8 | Piano a ras de suelo | `4bad6aa1` | aprobada | 0,6 s |
+| 9 | Pasada (vidrios oscuros) | `9150310a` | por confirmar | 0,6 s |
+| 10 | Cola lateral | `af622d4b` | por confirmar | 0,6 s |
+| 11 | Cenital | `813b82e5` | aprobada | 0,8 s |
+| 12 | Cola (estilo Porsche, cierre) | `03156f12` | aprobada | 1,0 s |
 
-Duración del montaje: ~10,5 s · 14 clips × 4 cr = **56 cr** (aprobadas: 9 × 4 = 36 cr · por confirmar: 5 × 4 = 20 cr).
+Montaje ~8,9 s · 12 clips × 4 cr = **48 cr** (aprobadas 8 = 32 cr · por confirmar 4 = 16 cr).
 
 ---
 
-## 1. Pits · volante  ·  imagen `0e3fdaf2-c7b0-4812-a37b-d93d3e7f6878`  ·  aprobada
+## 1. Pits · volante  ·  `0e3fdaf2-c7b0-4812-a37b-d93d3e7f6878`  ·  aprobada
 
 ```
 START FRAME: @Image 1 is the exact first frame.
@@ -36,7 +34,7 @@ AUDIO: quiet garage ambience and a distant engine idling; no music, no voice.
 HOLD FOR THE FULL TIMELINE: every material, stitching, badge and marking stays exactly as in the start frame; no new lettering; the top edge of the frame stays below the dashboard, so no windscreen and no outside view ever appear.
 ```
 
-## 2. Pits · cabecera GR  ·  imagen `1ffa203f-facc-46c5-8aa4-50ecc9f8af64`  ·  aprobada
+## 2. Pits · cabecera GR  ·  `1ffa203f-facc-46c5-8aa4-50ecc9f8af64`  ·  aprobada
 
 ```
 START FRAME: @Image 1 is the exact first frame.
@@ -47,18 +45,7 @@ AUDIO: quiet garage ambience and a distant engine idling; no music, no voice.
 HOLD FOR THE FULL TIMELINE: every material, stitching, badge and marking stays exactly as in the start frame; no new lettering; the right edge of the frame only ever shows the dark inner B-pillar trim; no door frame, door opening or outdoor view appears.
 ```
 
-## 3. Tacómetro (barra sube)  ·  imagen `e63b081f-9aa3-4fe1-acc0-7db8980412af`  ·  por confirmar
-
-```
-START FRAME: @Image 1 is the exact first frame.
-STYLE, CAMERA AND CONTINUITY: photoreal automotive film, understated documentary realism, realistic exposure, neutral colour, subtle 35mm grain. One continuous 2-second take that opens exactly on the start frame; no cuts, no transitions, no added blur effects. Camera locked to the dashboard on a 50 mm-equivalent lens, about 47° diagonal field of view, with only the fine vibration of a running engine.
-LIGHT AND TEXTURE: dark cabin, the instrument display glowing; soft reflections on the cluster hood.
-ACTION TIMING: 0–0.3 s — steady. 0.3–1.2 s — the engine is revved: the segments of the tachometer bar fill smoothly along the arc up into the red zone near 7. 1.2–2.0 s — the bar falls back to about 4. Every number on the display stays fixed.
-AUDIO: a sharp three-cylinder rev from inside the cabin; no music, no voice.
-HOLD FOR THE FULL TIMELINE: every material, stitching, badge and marking stays exactly as in the start frame; no new lettering; only the tachometer bar and its glow move.
-```
-
-## 4. Capó (estilo Porsche)  ·  imagen `57524078-7cb0-414f-b38a-70982ba9b446`  ·  aprobada
+## 3. Capó (estilo Porsche)  ·  `57524078-7cb0-414f-b38a-70982ba9b446`  ·  aprobada
 
 ```
 START FRAME: @Image 1 is the exact first frame.
@@ -71,7 +58,7 @@ AUDIO: engine at steady high revs and wind; no music, no voice.
 HOLD FOR THE FULL TIMELINE: same hatchback, colour, wheels and white GR plate card as the start frame, real proportions; no added text, logos, people or tower; any driver wears a black helmet in the left seat and there is no passenger.
 ```
 
-## 5. Parrilla / intercooler  ·  imagen `58cf3db3-94a3-4a0b-9e38-261861d4f1d3`  ·  aprobada
+## 4. Parrilla / intercooler  ·  `58cf3db3-94a3-4a0b-9e38-261861d4f1d3`  ·  aprobada
 
 ```
 START FRAME: @Image 1 is the exact first frame.
@@ -84,7 +71,7 @@ AUDIO: intake roar and engine; no music, no voice.
 HOLD FOR THE FULL TIMELINE: same hatchback, colour, wheels and white GR plate card as the start frame, real proportions; no added text, logos, people or tower; any driver wears a black helmet in the left seat and there is no passenger.
 ```
 
-## 6. Rueda trasera girando  ·  imagen `07f6858a-af80-480f-9b77-bb7de6ada31c`  ·  por confirmar
+## 5. Rueda trasera girando  ·  `791ffa65-45b1-4052-b206-5cc80c59cfea`  ·  por confirmar
 
 ```
 START FRAME: @Image 1 is the exact first frame.
@@ -97,7 +84,7 @@ AUDIO: tyre roar and engine; no music, no voice.
 HOLD FOR THE FULL TIMELINE: same hatchback, colour, wheels and white GR plate card as the start frame, real proportions; no added text, logos, people or tower; any driver wears a black helmet in the left seat and there is no passenger.
 ```
 
-## 7. Escape en recta  ·  imagen `7fe38c52-615b-4dcb-8b4a-76cf9aded742`  ·  aprobada
+## 6. Escape en recta  ·  `7fe38c52-615b-4dcb-8b4a-76cf9aded742`  ·  aprobada
 
 ```
 START FRAME: @Image 1 is the exact first frame.
@@ -110,7 +97,7 @@ AUDIO: deep exhaust note rising with revs; no music, no voice.
 HOLD FOR THE FULL TIMELINE: same hatchback, colour, wheels and white GR plate card as the start frame, real proportions; no added text, logos, people or tower; any driver wears a black helmet in the left seat and there is no passenger.
 ```
 
-## 8. Tapabarro (insignia)  ·  imagen `f2fde568-38da-40ad-81ce-edd784e44b0c`  ·  por confirmar
+## 7. Tapabarro (insignia)  ·  `f2fde568-38da-40ad-81ce-edd784e44b0c`  ·  por confirmar
 
 ```
 START FRAME: @Image 1 is the exact first frame.
@@ -123,7 +110,7 @@ AUDIO: engine and wind; no music, no voice.
 HOLD FOR THE FULL TIMELINE: same hatchback, colour, wheels and white GR plate card as the start frame, real proportions; no added text, logos, people or tower; any driver wears a black helmet in the left seat and there is no passenger.
 ```
 
-## 9. Piano a ras de suelo  ·  imagen `4bad6aa1-a5ee-4fa0-bec6-ede33523774a`  ·  aprobada
+## 8. Piano a ras de suelo  ·  `4bad6aa1-a5ee-4fa0-bec6-ede33523774a`  ·  aprobada
 
 ```
 START FRAME: @Image 1 is the exact first frame.
@@ -136,7 +123,7 @@ AUDIO: the drumming of the tyre on the kerb and the engine passing by; no music,
 HOLD FOR THE FULL TIMELINE: same hatchback, colour, wheels and white GR plate card as the start frame, real proportions; no added text, logos, people or tower; any driver wears a black helmet in the left seat and there is no passenger.
 ```
 
-## 10. Pasada (vidrios oscuros)  ·  imagen `9150310a-b44c-4bac-a8d6-6b602bb3f121`  ·  por confirmar
+## 9. Pasada (vidrios oscuros)  ·  `9150310a-b44c-4bac-a8d6-6b602bb3f121`  ·  por confirmar
 
 ```
 START FRAME: @Image 1 is the exact first frame.
@@ -149,7 +136,7 @@ AUDIO: engine passing with a Doppler shift; no music, no voice.
 HOLD FOR THE FULL TIMELINE: same hatchback, colour, wheels and white GR plate card as the start frame, real proportions; no added text, logos, people or tower; any driver wears a black helmet in the left seat and there is no passenger.
 ```
 
-## 11. Cola lateral  ·  imagen `af622d4b-71f6-479f-bdfd-fa9bce1442af`  ·  por confirmar
+## 10. Cola lateral  ·  `af622d4b-71f6-479f-bdfd-fa9bce1442af`  ·  por confirmar
 
 ```
 START FRAME: @Image 1 is the exact first frame.
@@ -162,20 +149,7 @@ AUDIO: exhaust and wind; no music, no voice.
 HOLD FOR THE FULL TIMELINE: same hatchback, colour, wheels and white GR plate card as the start frame, real proportions; no added text, logos, people or tower; any driver wears a black helmet in the left seat and there is no passenger.
 ```
 
-## 12. Cresta a 150–170 km/h  ·  imagen `b6ab624d-b057-4682-936f-77ae72511dd0`  ·  aprobada
-
-```
-START FRAME: @Image 1 is the exact first frame.
-STYLE, CAMERA AND CONTINUITY: photoreal automotive film shot on a real camera, understated documentary realism, realistic exposure, neutral colour, subtle 35mm grain. One continuous 2-second take that opens exactly on the start frame; no cuts, no transitions, no added blur effects, only the natural motion blur and focus falloff a real camera records. Trackside handheld camera, 70 mm-equivalent lens, about 35° diagonal field of view, panning hard to follow the car with natural shake.
-LIGHT AND TEXTURE: low warm late-afternoon sun, hard shadows, key-to-fill about 3:1. Matte grey wrap with a soft satin sheen, forged-carbon roof weave, carbon mirrors, light champagne-bronze 10-spoke wheels, red calipers, soot-darkened stainless exhaust tips.
-PHYSICS: 1.28-tonne car; the springs extend over the crest and compress on landing; wheels keep turning at road speed.
-ENVIRONMENT: the same track as the start frame, asphalt, kerbs and green hills; the car runs counterclockwise; no timing tower anywhere.
-ACTION TIMING: 0–2.0 s — the car crests the rise at about 160 km/h; at the top the suspension unloads and the body rises a few centimetres, then settles as it drops away.
-AUDIO: engine near the limiter and wind; no music, no voice.
-HOLD FOR THE FULL TIMELINE: same hatchback, colour, wheels and white GR plate card as the start frame, real proportions; no added text, logos, people or tower; any driver wears a black helmet in the left seat and there is no passenger.
-```
-
-## 13. Cenital  ·  imagen `813b82e5-95d3-416b-a2a6-8ecb106525f6`  ·  aprobada
+## 11. Cenital  ·  `813b82e5-95d3-416b-a2a6-8ecb106525f6`  ·  aprobada
 
 ```
 START FRAME: @Image 1 is the exact first frame.
@@ -188,7 +162,7 @@ AUDIO: distant engine and wind; no music, no voice.
 HOLD FOR THE FULL TIMELINE: same hatchback, colour, wheels and white GR plate card as the start frame, real proportions; no added text, logos, people or tower; any driver wears a black helmet in the left seat and there is no passenger.
 ```
 
-## 14. Cola (estilo Porsche, cierre)  ·  imagen `03156f12-3212-4640-b359-22fba1d6d36e`  ·  aprobada
+## 12. Cola (estilo Porsche, cierre)  ·  `03156f12-3212-4640-b359-22fba1d6d36e`  ·  aprobada
 
 ```
 START FRAME: @Image 1 is the exact first frame.

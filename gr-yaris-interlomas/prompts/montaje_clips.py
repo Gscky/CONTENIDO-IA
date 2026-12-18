@@ -22,11 +22,6 @@ clips=[
   light="LIGHT AND TEXTURE: low warm sun from the left of the frame lights the front of the headrest, the GR badge and the metal bracket; the rear cabin stays in dim shade.",
   action="ACTION TIMING: 0–2.0 s — nothing moves; the highlight on the metal bracket glides slightly as the camera slides.",
   audio=AUDIO_PITS, extra="the right edge of the frame only ever shows the dark inner B-pillar trim; no door frame, door opening or outdoor view appears."),
- dict(n=3,name="Tacómetro (barra sube)",img="e63b081f-9aa3-4fe1-acc0-7db8980412af",ok="por confirmar",use="0,8 s",int=True,
-  cam="Camera locked to the dashboard on a 50 mm-equivalent lens, about 47° diagonal field of view, with only the fine vibration of a running engine.",
-  light="LIGHT AND TEXTURE: dark cabin, the instrument display glowing; soft reflections on the cluster hood.",
-  action="ACTION TIMING: 0–0.3 s — steady. 0.3–1.2 s — the engine is revved: the segments of the tachometer bar fill smoothly along the arc up into the red zone near 7. 1.2–2.0 s — the bar falls back to about 4. Every number on the display stays fixed.",
-  audio="AUDIO: a sharp three-cylinder rev from inside the cabin; no music, no voice.", extra="only the tachometer bar and its glow move."),
  dict(n=6,name="Capó (estilo Porsche)",img="57524078-7cb0-414f-b38a-70982ba9b446",ok="aprobada",use="0,8 s",int=False,
   cam="Camera rigidly mounted on the car at the front, 28 mm-equivalent lens, about 75° diagonal field of view, keeping the same 20° dutch angle as the start frame; the bonnet and emblem stay locked in frame.",
   action="ACTION TIMING: 0–2.0 s — the car drives straight at about 120 km/h; the asphalt visible at the edge of the frame streams past with natural motion blur; small road vibration through the body.",
@@ -37,7 +32,7 @@ clips=[
   action="ACTION TIMING: 0–2.0 s — the car holds its place in frame at about 110 km/h; the honeycomb grille and intercooler stay sharp while the road beneath streams toward the camera.",
   physics="PHYSICS: 1.28-tonne car at constant speed; the nose rises and dips a few millimetres over the road surface.",
   audio="AUDIO: intake roar and engine; no music, no voice."),
- dict(n=8,name="Rueda trasera girando",img="07f6858a-af80-480f-9b77-bb7de6ada31c",ok="por confirmar",use="0,7 s",int=False,
+ dict(n=8,name="Rueda trasera girando",img="791ffa65-45b1-4052-b206-5cc80c59cfea",ok="por confirmar",use="0,7 s",int=False,
   cam="Camera on a tracking vehicle alongside the car at the same speed, 0.9 m from the wheel, 35 mm-equivalent lens, about 63° diagonal field of view.",
   action="ACTION TIMING: 0–2.0 s — the rear wheel stays fixed in frame while it spins fast at about 120 km/h road speed: the spokes smear into a natural rotational blur, the red caliper stays still and sharp, the asphalt streams past below.",
   physics="PHYSICS: the tyre rolls without slipping; the wheel rotation matches the road speed; the suspension makes small movements over the surface.",
@@ -67,11 +62,6 @@ clips=[
   action="ACTION TIMING: 0–2.0 s — the full-width red tail light bar stays sharp in frame while the track streams past at about 110 km/h.",
   physics="PHYSICS: constant speed; small body movements on the springs.",
   audio="AUDIO: exhaust and wind; no music, no voice."),
- dict(n=15,name="Cresta a 150–170 km/h",img="b6ab624d-b057-4682-936f-77ae72511dd0",ok="aprobada",use="0,8 s",int=False,
-  cam="Trackside handheld camera, 70 mm-equivalent lens, about 35° diagonal field of view, panning hard to follow the car with natural shake.",
-  action="ACTION TIMING: 0–2.0 s — the car crests the rise at about 160 km/h; at the top the suspension unloads and the body rises a few centimetres, then settles as it drops away.",
-  physics="PHYSICS: 1.28-tonne car; the springs extend over the crest and compress on landing; wheels keep turning at road speed.",
-  audio="AUDIO: engine near the limiter and wind; no music, no voice."),
  dict(n=16,name="Cenital",img="813b82e5-95d3-416b-a2a6-8ecb106525f6",ok="aprobada",use="0,8 s",int=False,
   cam="Drone straight overhead, 24 mm-equivalent lens, about 84° diagonal field of view, flying to follow the car at the same speed so it stays centred.",
   action="ACTION TIMING: 0–2.0 s — the car runs along the track at about 130 km/h in the counterclockwise direction; the asphalt and kerbs stream under it; its hard shadow travels with it.",
@@ -89,7 +79,7 @@ for c in clips:
     else:
         p=["START FRAME: @Image 1 is the exact first frame.", STYLE_EXT.format(cam=c['cam']), LOOK_EXT, c['physics'], ENV_EXT, c['action'], c['audio'], HOLD_EXT]
     c['prompt']="\n".join(p)
-order=['Pits · volante','Pits · cabecera GR','Tacómetro (barra sube)','Capó (estilo Porsche)','Parrilla / intercooler','Rueda trasera girando','Escape en recta','Tapabarro (insignia)','Piano a ras de suelo','Pasada (vidrios oscuros)','Cola lateral','Cresta a 150–170 km/h','Cenital','Cola (estilo Porsche, cierre)']
+order=['Pits · volante','Pits · cabecera GR','Capó (estilo Porsche)','Parrilla / intercooler','Rueda trasera girando','Escape en recta','Tapabarro (insignia)','Piano a ras de suelo','Pasada (vidrios oscuros)','Cola lateral','Cenital','Cola (estilo Porsche, cierre)']
 clips.sort(key=lambda c: order.index(c['name']))
 for i,c in enumerate(clips): c['n']=i+1
 json.dump(clips,open('montaje_clips.json','w'),ensure_ascii=False,indent=1)
