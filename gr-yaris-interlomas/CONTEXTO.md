@@ -2,6 +2,17 @@
 
 Este archivo es para que otra cuenta de Claude siga exactamente donde quedamos. **Léelo entero antes de hacer nada.** Después lee `skills/director-video-realista/SKILL.md` (sección "Autos y productos reales"), `skills/joshhoole-image-director/SKILL.md` y `skills/tig-blocking-map/SKILL.md`.
 
+## ⚠️ ESTADO AL 18-DIC-2026 00:50 (esto manda sobre lo de abajo)
+- **Plan nuevo:** montaje rápido de cortes < 1 s (~10,5 s), estilo referencias Porsche vertical + carrera horizontal (`referencias/porsche_sheet.jpg`, `f1_sheet.jpg`). Lista y prompts de video: `prompts/montaje_clips.md` (datos en `montaje_clips.json`).
+- **Método que funciona:** block map por código → Gabo lo aprueba → Nano Banana 3 (0,75 cr) → Happy Wan 2 s 720p (4 cr; 1080p = 8 cr). **Siempre prompt + costo y esperar "dale".** Siempre block map antes de producir una imagen.
+- **Reglas nuevas de Gabo:** desenfoque natural de cámara SÍ (sin efectos añadidos ni transiciones). Pista siempre antihoraria. Sin torre salvo mirando a la cresta. Piloto con casco negro en asiento izquierdo, sin pasajero. Auto **automático** (palanca P-R-N-D-M). En tomas interiores no se ve nada de afuera ni el marco de la puerta. Para piezas del auto usar SIEMPRE fotos reales (ángulos nuevos inventados cambian el auto).
+- **Box de pits (geometría):** auto con eje en x = 3,2 m y portón de x = 2,6 a 6,4 → el lado del piloto queda frente al muro del box. Escena 3D: `maquetas/montaje/env_box_pits.py`.
+- **Imágenes del montaje (job IDs):** volante pits `0e3fdaf2-c7b0-4812-a37b-d93d3e7f6878` ✅ · cabecera pits `1ffa203f-facc-46c5-8aa4-50ecc9f8af64` ✅ · tacómetro (tablero real IMG_1527, subida `205c5f0d-046d-4f1f-b8fe-5405f936592f`) `e63b081f-9aa3-4fe1-acc0-7db8980412af` ⏳ · capó `57524078-7cb0-414f-b38a-70982ba9b446` ✅ · parrilla `58cf3db3-94a3-4a0b-9e38-261861d4f1d3` ✅ · rueda trasera `07f6858a-af80-480f-9b77-bb7de6ada31c` ⏳ · escape `7fe38c52-615b-4dcb-8b4a-76cf9aded742` ✅ · tapabarro `f2fde568-38da-40ad-81ce-edd784e44b0c` ⏳ · piano `4bad6aa1-a5ee-4fa0-bec6-ede33523774a` ✅ · pasada `9150310a-b44c-4bac-a8d6-6b602bb3f121` ⏳ · cola lateral `af622d4b-71f6-479f-bdfd-fa9bce1442af` ⏳ · cresta `b6ab624d-b057-4682-936f-77ae72511dd0` ✅ · cenital `813b82e5-95d3-416b-a2a6-8ecb106525f6` ✅ · cola cierre `03156f12-3212-4640-b359-22fba1d6d36e` ✅.
+- **Descartadas:** modo TRACK, POV manejando, entrada a la curva. **Stand by:** curva Interlomas desde foto real (3 GR Yaris, edificio Goodyear; curva este del mapa).
+- **Fotos reales con placa GR:** IMG_1303 `c8ce7e98-7455-4f79-b666-5ddf0cac963d`, IMG_1310 `a3a245ee-fc17-4be2-89fe-99cdb40d7019`. Referencias de lugar sin torre: recta `c152a407-9b88-4a65-bc7c-cb35cb364124`, curva `efd87772-70d5-44bd-99c7-52ea057c29c6`.
+- **Limitación:** el sandbox no llega al CDN de Higgsfield (no se pueden ver ni descargar resultados) y el navegador está desconectado; Gabo revisa. Fotos de terceros se suben con `media_upload_widget`, nunca al repo público.
+- Saldo ≈ 143,9 cr.
+
 ## Quién y qué
 - Gabo (Chile) arma con Luca un estudio de contenido con IA. Herramienta: **Higgsfield** (MCP). Hablar en español de Chile, simple y directo. "Fixfield" = Higgsfield.
 - Pieza: video cinematográfico de ~12 s, **16:9**, del **auto propio de Gabo**. Meta: calidad de marca ("cuando nos contrate una marca de autos"). **Tiene que estar hecho CON IA**, no con su video real.
