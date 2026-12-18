@@ -117,3 +117,5 @@ URLs públicas: resultados `https://d8j0ntlcm91z4.cloudfront.net/user_3MJAAH8htO
 3. Montaje de la escena A (1A → 1B → 1C → 2) con el sonido real del motor.
 - **Escape PRO (18-dic):** render brazo media `be2b5c21-5828-4045-8397-045236971572` → imagen NB3 `0f6a9008-9131-4c88-89ca-0edd9ffc857d` (ambas ruedas barridas, humo). Saldo ≈76,45 cr.
 - **Escape PRO v2 (18-dic, solo escapes, opción B dos colas):** render media `94678d5d-e38c-4566-91dd-af1579898c21` → imagen NB3 `6d038f02-ac30-4e58-84c5-5407ddfbae98`. (v1 0f6a9008 descartada: se veían ruedas). Saldo ≈75,7 cr.
+- **Regla Gabo (18-dic):** SIEMPRE trabajar desde el modelo 3D a escala real (block map → NB3). Modelo corregido `/home/claude/gr/modelo3d/car_fix.bin`: difusor negro brillante y colas oscuras con hollín; calibrado contra IMG_1304 (franja, reflectores y colas < 2 cm).
+- **Escape piso (block map):** cámara 8 cm del suelo, 1 m detrás del parachoques, centrada, mira a (1.97, 0.27, 0), fov 78 → `maquetas/montaje/encuadre_escape_piso.png`.
