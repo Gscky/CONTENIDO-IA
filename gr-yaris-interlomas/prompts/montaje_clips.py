@@ -22,21 +22,11 @@ clips=[
   light="LIGHT AND TEXTURE: low warm sun from the left of the frame lights the front of the headrest, the GR badge and the metal bracket; the rear cabin stays in dim shade.",
   action="ACTION TIMING: 0–2.0 s — nothing moves; the highlight on the metal bracket glides slightly as the camera slides.",
   audio=AUDIO_PITS, extra="the right edge of the frame only ever shows the dark inner B-pillar trim; no door frame, door opening or outdoor view appears."),
- dict(n=3,name="Tacómetro (aguja sube)",img="465758ef-3d58-40fe-a9bf-9c9be387ea97",ok="por confirmar",use="0,8 s",int=True,
+ dict(n=3,name="Tacómetro (barra sube)",img="e63b081f-9aa3-4fe1-acc0-7db8980412af",ok="por confirmar",use="0,8 s",int=True,
   cam="Camera locked to the dashboard on a 50 mm-equivalent lens, about 47° diagonal field of view, with only the fine vibration of a running engine.",
   light="LIGHT AND TEXTURE: dark cabin, the instrument display glowing; soft reflections on the cluster hood.",
-  action="ACTION TIMING: 0–0.4 s — idle. 0.4–1.4 s — the engine is revved: the tachometer needle sweeps smoothly up to about 6,000 rpm. 1.4–2.0 s — it falls back to about 4,000 rpm.",
-  audio="AUDIO: a sharp three-cylinder rev from inside the cabin; no music, no voice.", extra="only the needle and its glow move."),
- dict(n=4,name="Modo TRACK (perilla)",img="2bb40d33-a116-4ad5-8423-377271770be7",ok="REVISAR: muestra palanca manual",use="0,7 s",int=True,
-  cam="Camera locked on a 50 mm-equivalent lens, about 47° diagonal field of view, with a quiet handheld breath.",
-  light="LIGHT AND TEXTURE: dark cabin, a soft warm edge light on the hand and the dial.",
-  action="ACTION TIMING: 0–0.6 s — the hand in the start frame rests on the round drive-mode dial. 0.6–1.2 s — it turns the dial one click clockwise to the TRACK position and the dial's indicator lights up. 1.2–2.0 s — the hand lets go and stays still.",
-  audio="AUDIO: one firm mechanical click of the dial; low engine idle; no music, no voice.", extra="no new lettering; the dial markings stay as they are."),
- dict(n=5,name="POV volante",img="ee18f9ac-2bfb-4e10-9741-ac9917caba4f",ok="por confirmar",use="0,8 s",int=True,
-  cam="Onboard camera rigidly mounted inside the cabin behind the driver's head, 24 mm-equivalent lens, about 84° diagonal field of view; the cabin stays locked in frame with only road vibration.",
-  light="LIGHT AND TEXTURE: low warm sun outside, the cabin darker; natural motion blur on the track streaming past the windscreen.",
-  action="ACTION TIMING: 0–2.0 s — the car runs at about 130 km/h into a left-hand bend; the steering wheel and the gloved hands on it turn smoothly about 15° to the left; the track ahead sweeps to the right.",
-  audio="AUDIO: engine at high revs and tyre roar from inside; no music, no voice.", extra="the track runs counterclockwise; no timing tower outside."),
+  action="ACTION TIMING: 0–0.3 s — steady. 0.3–1.2 s — the engine is revved: the segments of the tachometer bar fill smoothly along the arc up into the red zone near 7. 1.2–2.0 s — the bar falls back to about 4. Every number on the display stays fixed.",
+  audio="AUDIO: a sharp three-cylinder rev from inside the cabin; no music, no voice.", extra="only the tachometer bar and its glow move."),
  dict(n=6,name="Capó (estilo Porsche)",img="57524078-7cb0-414f-b38a-70982ba9b446",ok="aprobada",use="0,8 s",int=False,
   cam="Camera rigidly mounted on the car at the front, 28 mm-equivalent lens, about 75° diagonal field of view, keeping the same 20° dutch angle as the start frame; the bonnet and emblem stay locked in frame.",
   action="ACTION TIMING: 0–2.0 s — the car drives straight at about 120 km/h; the asphalt visible at the edge of the frame streams past with natural motion blur; small road vibration through the body.",
@@ -47,12 +37,12 @@ clips=[
   action="ACTION TIMING: 0–2.0 s — the car holds its place in frame at about 110 km/h; the honeycomb grille and intercooler stay sharp while the road beneath streams toward the camera.",
   physics="PHYSICS: 1.28-tonne car at constant speed; the nose rises and dips a few millimetres over the road surface.",
   audio="AUDIO: intake roar and engine; no music, no voice."),
- dict(n=8,name="Rueda trasera girando",img="62810a63-ef8e-4147-b2b5-03e7494e7c19",ok="por confirmar",use="0,7 s",int=False,
+ dict(n=8,name="Rueda trasera girando",img="07f6858a-af80-480f-9b77-bb7de6ada31c",ok="por confirmar",use="0,7 s",int=False,
   cam="Camera on a tracking vehicle alongside the car at the same speed, 0.9 m from the wheel, 35 mm-equivalent lens, about 63° diagonal field of view.",
   action="ACTION TIMING: 0–2.0 s — the rear wheel stays fixed in frame while it spins fast at about 120 km/h road speed: the spokes smear into a natural rotational blur, the red caliper stays still and sharp, the asphalt streams past below.",
   physics="PHYSICS: the tyre rolls without slipping; the wheel rotation matches the road speed; the suspension makes small movements over the surface.",
   audio="AUDIO: tyre roar and engine; no music, no voice."),
- dict(n=9,name="Escape en recta",img="d563cfc8-300c-4775-8c7b-04c8a1ff9d3e",ok="por confirmar",use="0,7 s",int=False,
+ dict(n=9,name="Escape en recta",img="7fe38c52-615b-4dcb-8b4a-76cf9aded742",ok="aprobada",use="0,7 s",int=False,
   cam="Camera on a tracking vehicle low behind the rear corner at the same speed, keeping the start-frame angle, 35 mm-equivalent lens, about 63° diagonal field of view.",
   action="ACTION TIMING: 0–2.0 s — the car accelerates down the straight at about 100 km/h; heat shimmer trembles behind the exhaust tip; no flames; the road streams past.",
   physics="PHYSICS: under acceleration the rear squats a few millimetres; the body vibrates slightly.",
@@ -67,11 +57,6 @@ clips=[
   action="ACTION TIMING: 0–2.0 s — the car continues in the direction it already points in the start frame at about 90 km/h; its wheel rides over the kerb, the suspension compresses and rebounds, and the car leaves the frame.",
   physics="PHYSICS: 1.28-tonne car; the tyre deforms slightly on the kerb edge and the body lifts a few centimetres on that side.",
   audio="AUDIO: the drumming of the tyre on the kerb and the engine passing by; no music, no voice."),
- dict(n=12,name="Entrada a la curva",img="1c711dfc-c5dd-4396-805e-2032452ed77f",ok="aprobada",use="0,8 s",int=False,
-  cam="Trackside handheld camera, 85 mm-equivalent lens, about 29° diagonal field of view, panning to follow the car with a natural operator's lag and slight shake.",
-  action="ACTION TIMING: 0–2.0 s — the car brakes and turns into a left-hand corner at about 110 km/h; the front wheels steer left and the body leans to the outside.",
-  physics="PHYSICS: weight transfers forward under braking, the nose dips, then the body rolls about 2° to the outside of the turn.",
-  audio="AUDIO: downshift blip, engine and tyre scrub; no music, no voice."),
  dict(n=13,name="Pasada (vidrios oscuros)",img="9150310a-b44c-4bac-a8d6-6b602bb3f121",ok="por confirmar",use="0,6 s",int=False,
   cam="Trackside camera on a tripod head, 50 mm-equivalent lens, about 47° diagonal field of view, panning smoothly with the car.",
   action="ACTION TIMING: 0–2.0 s — the car passes at about 140 km/h; the windows stay dark; the background streams with natural motion blur.",
@@ -104,7 +89,7 @@ for c in clips:
     else:
         p=["START FRAME: @Image 1 is the exact first frame.", STYLE_EXT.format(cam=c['cam']), LOOK_EXT, c['physics'], ENV_EXT, c['action'], c['audio'], HOLD_EXT]
     c['prompt']="\n".join(p)
-order=['Pits · volante','Pits · cabecera GR','Modo TRACK (perilla)','Tacómetro (aguja sube)','Capó (estilo Porsche)','Parrilla / intercooler','Rueda trasera girando','Escape en recta','POV volante','Tapabarro (insignia)','Piano a ras de suelo','Entrada a la curva','Pasada (vidrios oscuros)','Cola lateral','Cresta a 150–170 km/h','Cenital','Cola (estilo Porsche, cierre)']
+order=['Pits · volante','Pits · cabecera GR','Tacómetro (barra sube)','Capó (estilo Porsche)','Parrilla / intercooler','Rueda trasera girando','Escape en recta','Tapabarro (insignia)','Piano a ras de suelo','Pasada (vidrios oscuros)','Cola lateral','Cresta a 150–170 km/h','Cenital','Cola (estilo Porsche, cierre)']
 clips.sort(key=lambda c: order.index(c['name']))
 for i,c in enumerate(clips): c['n']=i+1
 json.dump(clips,open('montaje_clips.json','w'),ensure_ascii=False,indent=1)
