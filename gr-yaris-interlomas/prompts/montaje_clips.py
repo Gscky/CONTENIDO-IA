@@ -32,7 +32,7 @@ clips=[
   action="ACTION TIMING: 0–2.0 s — the car holds its place in frame at about 110 km/h; the honeycomb grille and intercooler stay sharp while the road beneath streams toward the camera.",
   physics="PHYSICS: 1.28-tonne car at constant speed; the nose rises and dips a few millimetres over the road surface.",
   audio="AUDIO: intake roar and engine; no music, no voice."),
- dict(n=8,name="Rueda trasera girando",img="791ffa65-45b1-4052-b206-5cc80c59cfea",ok="por confirmar",use="0,7 s",int=False,
+ dict(n=8,name="Rueda trasera girando",img="791ffa65-45b1-4052-b206-5cc80c59cfea",ok="aprobada",use="0,7 s",int=False,
   cam="Camera on a tracking vehicle alongside the car at the same speed, 0.9 m from the wheel, 35 mm-equivalent lens, about 63° diagonal field of view.",
   action="ACTION TIMING: 0–2.0 s — the rear wheel stays fixed in frame while it spins fast at about 120 km/h road speed: the spokes smear into a natural rotational blur, the red caliper stays still and sharp, the asphalt streams past below.",
   physics="PHYSICS: the tyre rolls without slipping; the wheel rotation matches the road speed; the suspension makes small movements over the surface.",
@@ -42,27 +42,22 @@ clips=[
   action="ACTION TIMING: 0–2.0 s — the car accelerates down the straight at about 100 km/h; heat shimmer trembles behind the exhaust tip; no flames; the road streams past.",
   physics="PHYSICS: under acceleration the rear squats a few millimetres; the body vibrates slightly.",
   audio="AUDIO: deep exhaust note rising with revs; no music, no voice."),
- dict(n=10,name="Tapabarro (insignia)",img="f2fde568-38da-40ad-81ce-edd784e44b0c",ok="por confirmar",use="0,6 s",int=False,
+ dict(n=10,name="Tapabarro (insignia)",img="f2fde568-38da-40ad-81ce-edd784e44b0c",ok="aprobada",use="0,6 s",int=False,
   cam="Camera on a tracking vehicle alongside at the same speed, 50 mm-equivalent lens, about 47° diagonal field of view.",
   action="ACTION TIMING: 0–2.0 s — the fender badge stays sharp and fixed in frame while the background streams past with natural motion blur at about 110 km/h.",
   physics="PHYSICS: constant speed; the body moves a few millimetres on its springs.",
   audio="AUDIO: engine and wind; no music, no voice."),
  dict(n=11,name="Piano a ras de suelo",img="4bad6aa1-a5ee-4fa0-bec6-ede33523774a",ok="aprobada",use="0,6 s",int=False,
   cam="Camera fixed on the ground next to the kerb, 24 mm-equivalent lens, about 84° diagonal field of view; it does not move.",
-  action="ACTION TIMING: 0–2.0 s — the car continues in the direction it already points in the start frame at about 90 km/h; its wheel rides over the kerb, the suspension compresses and rebounds, and the car leaves the frame.",
+  action="ACTION TIMING: 0–0.3 s — the car continues in the direction it already points in the start frame at about 90 km/h. 0.3–0.9 s — its wheel rides over the kerb, the suspension compresses and rebounds. 0.9–2.0 s — the car runs on and leaves the frame.",
   physics="PHYSICS: 1.28-tonne car; the tyre deforms slightly on the kerb edge and the body lifts a few centimetres on that side.",
   audio="AUDIO: the drumming of the tyre on the kerb and the engine passing by; no music, no voice."),
- dict(n=13,name="Pasada (vidrios oscuros)",img="9150310a-b44c-4bac-a8d6-6b602bb3f121",ok="por confirmar",use="0,6 s",int=False,
-  cam="Trackside camera on a tripod head, 50 mm-equivalent lens, about 47° diagonal field of view, panning smoothly with the car.",
-  action="ACTION TIMING: 0–2.0 s — the car passes at about 140 km/h; the windows stay dark; the background streams with natural motion blur.",
-  physics="PHYSICS: constant speed; wheels rotate to match the road speed.",
-  audio="AUDIO: engine passing with a Doppler shift; no music, no voice."),
- dict(n=14,name="Cola lateral",img="af622d4b-71f6-479f-bdfd-fa9bce1442af",ok="por confirmar",use="0,6 s",int=False,
+ dict(n=14,name="Cola lateral",img="af622d4b-71f6-479f-bdfd-fa9bce1442af",ok="aprobada",use="0,6 s",int=False,
   cam="Camera on a tracking vehicle beside the rear corner at the same speed, 50 mm-equivalent lens, about 47° diagonal field of view.",
   action="ACTION TIMING: 0–2.0 s — the full-width red tail light bar stays sharp in frame while the track streams past at about 110 km/h.",
   physics="PHYSICS: constant speed; small body movements on the springs.",
   audio="AUDIO: exhaust and wind; no music, no voice."),
- dict(n=16,name="Cenital",img="813b82e5-95d3-416b-a2a6-8ecb106525f6",ok="aprobada",use="0,8 s",int=False,
+ dict(n=16,name="Cenital",img="813b82e5-95d3-416b-a2a6-8ecb106525f6",ok="stand by",use="0,8 s",int=False,
   cam="Drone straight overhead, 24 mm-equivalent lens, about 84° diagonal field of view, flying to follow the car at the same speed so it stays centred.",
   action="ACTION TIMING: 0–2.0 s — the car runs along the track at about 130 km/h in the counterclockwise direction; the asphalt and kerbs stream under it; its hard shadow travels with it.",
   physics="PHYSICS: constant speed; wheels rotate at road speed.",
@@ -79,7 +74,7 @@ for c in clips:
     else:
         p=["START FRAME: @Image 1 is the exact first frame.", STYLE_EXT.format(cam=c['cam']), LOOK_EXT, c['physics'], ENV_EXT, c['action'], c['audio'], HOLD_EXT]
     c['prompt']="\n".join(p)
-order=['Pits · volante','Pits · cabecera GR','Capó (estilo Porsche)','Parrilla / intercooler','Rueda trasera girando','Escape en recta','Tapabarro (insignia)','Piano a ras de suelo','Pasada (vidrios oscuros)','Cola lateral','Cenital','Cola (estilo Porsche, cierre)']
+order=['Pits · volante','Pits · cabecera GR','Capó (estilo Porsche)','Parrilla / intercooler','Rueda trasera girando','Escape en recta','Tapabarro (insignia)','Piano a ras de suelo','Cola lateral','Cenital','Cola (estilo Porsche, cierre)']
 clips.sort(key=lambda c: order.index(c['name']))
 for i,c in enumerate(clips): c['n']=i+1
 json.dump(clips,open('montaje_clips.json','w'),ensure_ascii=False,indent=1)
