@@ -119,3 +119,4 @@ URLs públicas: resultados `https://d8j0ntlcm91z4.cloudfront.net/user_3MJAAH8htO
 - **Escape PRO v2 (18-dic, solo escapes, opción B dos colas):** render media `94678d5d-e38c-4566-91dd-af1579898c21` → imagen NB3 `6d038f02-ac30-4e58-84c5-5407ddfbae98`. (v1 0f6a9008 descartada: se veían ruedas). Saldo ≈75,7 cr.
 - **Regla Gabo (18-dic):** SIEMPRE trabajar desde el modelo 3D a escala real (block map → NB3). Modelo corregido `/home/claude/gr/modelo3d/car_fix.bin`: difusor negro brillante y colas oscuras con hollín; calibrado contra IMG_1304 (franja, reflectores y colas < 2 cm).
 - **Escape piso (block map):** cámara 8 cm del suelo, 1 m detrás del parachoques, centrada, mira a (1.97, 0.27, 0), fov 78 → `maquetas/montaje/encuadre_escape_piso.png`.
+- **Escape a ras de piso (18-dic):** render media `78efc515-445c-488d-be86-68256c90baed`, IMG_1304 media `62178639-be11-44e9-9a62-684728f1c981` → imagen NB3 `3754b195-894c-4410-861c-406c13f07d18`. Saldo ≈74,95 cr.
